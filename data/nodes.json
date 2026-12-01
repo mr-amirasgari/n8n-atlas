@@ -119,13 +119,6 @@
     "official": true
   },
   {
-    "name": "AiTransform",
-    "package": "n8n-nodes-base",
-    "path": "dist/nodes/AiTransform/AiTransform.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
     "name": "AlibabaCloud",
     "package": "@n8n/nodes-langchain",
     "path": "dist/nodes/vendors/AlibabaCloud/AlibabaCloud.node.js",
@@ -567,13 +560,6 @@
     "official": true
   },
   {
-    "name": "Code",
-    "package": "@n8n/nodes-langchain",
-    "path": "dist/nodes/code/Code.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
     "name": "CoinGecko",
     "package": "n8n-nodes-base",
     "path": "dist/nodes/CoinGecko/CoinGecko.node.js",
@@ -654,13 +640,6 @@
     "name": "CrateDb",
     "package": "n8n-nodes-base",
     "path": "dist/nodes/CrateDb/CrateDb.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
-    "name": "Cron",
-    "package": "n8n-nodes-base",
-    "path": "dist/nodes/Cron/Cron.node.js",
     "type": "node",
     "official": true
   },
@@ -791,30 +770,9 @@
     "official": true
   },
   {
-    "name": "DocumentBinaryInputLoader",
-    "package": "@n8n/nodes-langchain",
-    "path": "dist/nodes/document_loaders/DocumentBinaryInputLoader/DocumentBinaryInputLoader.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
     "name": "DocumentDefaultDataLoader",
     "package": "@n8n/nodes-langchain",
     "path": "dist/nodes/document_loaders/DocumentDefaultDataLoader/DocumentDefaultDataLoader.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
-    "name": "DocumentGithubLoader",
-    "package": "@n8n/nodes-langchain",
-    "path": "dist/nodes/document_loaders/DocumentGithubLoader/DocumentGithubLoader.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
-    "name": "DocumentJsonInputLoader",
-    "package": "@n8n/nodes-langchain",
-    "path": "dist/nodes/document_loaders/DocumentJSONInputLoader/DocumentJsonInputLoader.node.js",
     "type": "node",
     "official": true
   },
@@ -1190,20 +1148,6 @@
     "official": true
   },
   {
-    "name": "Function",
-    "package": "n8n-nodes-base",
-    "path": "dist/nodes/Function/Function.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
-    "name": "FunctionItem",
-    "package": "n8n-nodes-base",
-    "path": "dist/nodes/FunctionItem/FunctionItem.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
     "name": "GetResponse",
     "package": "n8n-nodes-base",
     "path": "dist/nodes/GetResponse/GetResponse.node.js",
@@ -1561,13 +1505,6 @@
     "official": true
   },
   {
-    "name": "HtmlExtract",
-    "package": "n8n-nodes-base",
-    "path": "dist/nodes/HtmlExtract/HtmlExtract.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
     "name": "HttpRequest",
     "package": "n8n-nodes-base",
     "path": "dist/nodes/HttpRequest/HttpRequest.node.js",
@@ -1603,13 +1540,6 @@
     "official": true
   },
   {
-    "name": "ICalendar",
-    "package": "n8n-nodes-base",
-    "path": "dist/nodes/ICalendar/ICalendar.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
     "name": "If",
     "package": "n8n-nodes-base",
     "path": "dist/nodes/If/If.node.js",
@@ -1631,13 +1561,6 @@
     "official": true
   },
   {
-    "name": "Interval",
-    "package": "n8n-nodes-base",
-    "path": "dist/nodes/Interval/Interval.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
     "name": "InvoiceNinja",
     "package": "n8n-nodes-base",
     "path": "dist/nodes/InvoiceNinja/InvoiceNinja.node.js",
@@ -1649,13 +1572,6 @@
     "package": "n8n-nodes-base",
     "path": "dist/nodes/InvoiceNinja/InvoiceNinjaTrigger.node.js",
     "type": "trigger",
-    "official": true
-  },
-  {
-    "name": "ItemLists",
-    "package": "n8n-nodes-base",
-    "path": "dist/nodes/ItemLists/ItemLists.node.js",
-    "type": "node",
     "official": true
   },
   {
@@ -1981,13 +1897,6 @@
     "official": true
   },
   {
-    "name": "LmOpenAi",
-    "package": "@n8n/nodes-langchain",
-    "path": "dist/nodes/llms/LMOpenAi/LmOpenAi.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
     "name": "LmOpenHuggingFaceInference",
     "package": "@n8n/nodes-langchain",
     "path": "dist/nodes/llms/LMOpenHuggingFaceInference/LmOpenHuggingFaceInference.node.js",
@@ -2086,13 +1995,6 @@
     "official": true
   },
   {
-    "name": "ManualChatTrigger",
-    "package": "@n8n/nodes-langchain",
-    "path": "dist/nodes/trigger/ManualChatTrigger/ManualChatTrigger.node.js",
-    "type": "trigger",
-    "official": true
-  },
-  {
     "name": "ManualTrigger",
     "package": "n8n-nodes-base",
     "path": "dist/nodes/ManualTrigger/ManualTrigger.node.js",
@@ -2184,13 +2086,6 @@
     "official": true
   },
   {
-    "name": "MemoryChatRetriever",
-    "package": "@n8n/nodes-langchain",
-    "path": "dist/nodes/memory/MemoryChatRetriever/MemoryChatRetriever.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
     "name": "MemoryLakebaseChat",
     "package": "@n8n/nodes-langchain",
     "path": "dist/nodes/memory/MemoryLakebaseChat/MemoryLakebaseChat.node.js",
@@ -2212,13 +2107,6 @@
     "official": true
   },
   {
-    "name": "MemoryMotorhead",
-    "package": "@n8n/nodes-langchain",
-    "path": "dist/nodes/memory/MemoryMotorhead/MemoryMotorhead.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
     "name": "MemoryPostgresChat",
     "package": "@n8n/nodes-langchain",
     "path": "dist/nodes/memory/MemoryPostgresChat/MemoryPostgresChat.node.js",
@@ -2236,13 +2124,6 @@
     "name": "MemoryXata",
     "package": "@n8n/nodes-langchain",
     "path": "dist/nodes/memory/MemoryXata/MemoryXata.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
-    "name": "MemoryZep",
-    "package": "@n8n/nodes-langchain",
-    "path": "dist/nodes/memory/MemoryZep/MemoryZep.node.js",
     "type": "node",
     "official": true
   },
@@ -2464,13 +2345,6 @@
     "official": true
   },
   {
-    "name": "MoveBinaryData",
-    "package": "n8n-nodes-base",
-    "path": "dist/nodes/MoveBinaryData/MoveBinaryData.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
     "name": "Mqtt",
     "package": "n8n-nodes-base",
     "path": "dist/nodes/MQTT/Mqtt.node.js",
@@ -2640,22 +2514,8 @@
   },
   {
     "name": "OpenAi",
-    "package": "n8n-nodes-base",
-    "path": "dist/nodes/OpenAi/OpenAi.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
-    "name": "OpenAi",
     "package": "@n8n/nodes-langchain",
     "path": "dist/nodes/vendors/OpenAi/OpenAi.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
-    "name": "OpenAiAssistant",
-    "package": "@n8n/nodes-langchain",
-    "path": "dist/nodes/agents/OpenAiAssistant/OpenAiAssistant.node.js",
     "type": "node",
     "official": true
   },
@@ -2677,13 +2537,6 @@
     "name": "OracleSql",
     "package": "n8n-nodes-base",
     "path": "dist/nodes/Oracle/Sql/OracleSql.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
-    "name": "Orbit",
-    "package": "n8n-nodes-base",
-    "path": "dist/nodes/Orbit/Orbit.node.js",
     "type": "node",
     "official": true
   },
@@ -2908,27 +2761,6 @@
     "name": "Raindrop",
     "package": "n8n-nodes-base",
     "path": "dist/nodes/Raindrop/Raindrop.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
-    "name": "ReadBinaryFile",
-    "package": "n8n-nodes-base",
-    "path": "dist/nodes/ReadBinaryFile/ReadBinaryFile.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
-    "name": "ReadBinaryFiles",
-    "package": "n8n-nodes-base",
-    "path": "dist/nodes/ReadBinaryFiles/ReadBinaryFiles.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
-    "name": "ReadPDF",
-    "package": "n8n-nodes-base",
-    "path": "dist/nodes/ReadPdf/ReadPDF.node.js",
     "type": "node",
     "official": true
   },
@@ -3507,23 +3339,9 @@
     "official": true
   },
   {
-    "name": "ToolHttpRequest",
-    "package": "@n8n/nodes-langchain",
-    "path": "dist/nodes/tools/ToolHttpRequest/ToolHttpRequest.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
     "name": "ToolSearXng",
     "package": "@n8n/nodes-langchain",
     "path": "dist/nodes/tools/ToolSearXng/ToolSearXng.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
-    "name": "ToolSerpApi",
-    "package": "@n8n/nodes-langchain",
-    "path": "dist/nodes/tools/ToolSerpApi/ToolSerpApi.node.js",
     "type": "node",
     "official": true
   },
@@ -3696,20 +3514,6 @@
     "official": true
   },
   {
-    "name": "VectorStoreInMemoryInsert",
-    "package": "@n8n/nodes-langchain",
-    "path": "dist/nodes/vector_store/VectorStoreInMemoryInsert/VectorStoreInMemoryInsert.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
-    "name": "VectorStoreInMemoryLoad",
-    "package": "@n8n/nodes-langchain",
-    "path": "dist/nodes/vector_store/VectorStoreInMemoryLoad/VectorStoreInMemoryLoad.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
     "name": "VectorStoreMilvus",
     "package": "@n8n/nodes-langchain",
     "path": "dist/nodes/vector_store/VectorStoreMilvus/VectorStoreMilvus.node.js",
@@ -3745,20 +3549,6 @@
     "official": true
   },
   {
-    "name": "VectorStorePineconeInsert",
-    "package": "@n8n/nodes-langchain",
-    "path": "dist/nodes/vector_store/VectorStorePineconeInsert/VectorStorePineconeInsert.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
-    "name": "VectorStorePineconeLoad",
-    "package": "@n8n/nodes-langchain",
-    "path": "dist/nodes/vector_store/VectorStorePineconeLoad/VectorStorePineconeLoad.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
     "name": "VectorStoreQdrant",
     "package": "@n8n/nodes-langchain",
     "path": "dist/nodes/vector_store/VectorStoreQdrant/VectorStoreQdrant.node.js",
@@ -3780,44 +3570,9 @@
     "official": true
   },
   {
-    "name": "VectorStoreSupabaseInsert",
-    "package": "@n8n/nodes-langchain",
-    "path": "dist/nodes/vector_store/VectorStoreSupabaseInsert/VectorStoreSupabaseInsert.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
-    "name": "VectorStoreSupabaseLoad",
-    "package": "@n8n/nodes-langchain",
-    "path": "dist/nodes/vector_store/VectorStoreSupabaseLoad/VectorStoreSupabaseLoad.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
     "name": "VectorStoreWeaviate",
     "package": "@n8n/nodes-langchain",
     "path": "dist/nodes/vector_store/VectorStoreWeaviate/VectorStoreWeaviate.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
-    "name": "VectorStoreZep",
-    "package": "@n8n/nodes-langchain",
-    "path": "dist/nodes/vector_store/VectorStoreZep/VectorStoreZep.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
-    "name": "VectorStoreZepInsert",
-    "package": "@n8n/nodes-langchain",
-    "path": "dist/nodes/vector_store/VectorStoreZepInsert/VectorStoreZepInsert.node.js",
-    "type": "node",
-    "official": true
-  },
-  {
-    "name": "VectorStoreZepLoad",
-    "package": "@n8n/nodes-langchain",
-    "path": "dist/nodes/vector_store/VectorStoreZepLoad/VectorStoreZepLoad.node.js",
     "type": "node",
     "official": true
   },
@@ -3945,20 +3700,6 @@
     "package": "n8n-nodes-base",
     "path": "dist/nodes/Workable/WorkableTrigger.node.js",
     "type": "trigger",
-    "official": true
-  },
-  {
-    "name": "WorkflowTrigger",
-    "package": "n8n-nodes-base",
-    "path": "dist/nodes/WorkflowTrigger/WorkflowTrigger.node.js",
-    "type": "trigger",
-    "official": true
-  },
-  {
-    "name": "WriteBinaryFile",
-    "package": "n8n-nodes-base",
-    "path": "dist/nodes/WriteBinaryFile/WriteBinaryFile.node.js",
-    "type": "node",
     "official": true
   },
   {
