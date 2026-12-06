@@ -2217,7 +2217,7 @@
   },
   {
     "package": "@apergrex/n8n-nodes-franklab",
-    "version": "0.6.0",
+    "version": "0.7.0",
     "nodePath": "dist/nodes/FrankLab/FrankLab.node.js",
     "displayName": "FrankLab",
     "icon": {
@@ -3664,6 +3664,20 @@
     "assetStatus": "ok"
   },
   {
+    "package": "@backgrounderase/n8n-nodes-backgrounderase",
+    "version": "0.1.9",
+    "nodePath": "dist/nodes/BackgroundErase/BackgroundErase.node.js",
+    "displayName": "BackgroundErase",
+    "icon": {
+      "light": "assets/icons/community/064452a213f4a7ac80a6b88e.svg"
+    },
+    "categories": [
+      "Miscellaneous"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
     "package": "@bambuser/n8n-nodes-livecommerce",
     "version": "0.2.2",
     "nodePath": "dist/nodes/Bambuser/Bambuser.node.js",
@@ -4757,6 +4771,21 @@
     "assetStatus": "ok"
   },
   {
+    "package": "@blackswampai/n8n-nodes-medusa",
+    "version": "0.1.2",
+    "nodePath": "dist/nodes/Medusa/Medusa.node.js",
+    "displayName": "Medusa",
+    "icon": {
+      "light": "assets/icons/community/3a5baaa7fe0175765a978d23.svg",
+      "dark": "assets/icons/community/89815d963cdd2e02d79d37e8.svg"
+    },
+    "categories": [
+      "Sales"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
     "package": "@blackswampai/n8n-nodes-novu",
     "version": "0.1.2",
     "nodePath": "dist/nodes/Novu/Novu.node.js",
@@ -5037,41 +5066,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "@boazlai/n8n-nodes-lightrag",
-    "version": "0.2.2",
-    "nodePath": "dist/nodes/LightRAG/LightRAG.node.js",
-    "displayName": "LightRAG",
-    "icon": {
-      "light": "assets/icons/community/52a99c5ecf9bfc1a976e7a52.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "@boazlai/n8n-nodes-lightrag",
-    "version": "0.2.2",
-    "nodePath": "dist/nodes/LightRAGTool/LightRAGTool.node.js",
-    "displayName": "LightRAG Tool",
-    "icon": {
-      "light": "assets/icons/community/ac887834a2d0502b0d87f7ec.svg"
-    },
-    "categories": [
-      "AI"
-    ],
-    "subcategories": {
-      "AI": [
-        "Vector Stores",
-        "Tools",
-        "Root Nodes"
-      ],
-      "Tools": [
-        "Other Tools"
-      ]
-    },
-    "assetStatus": "ok"
-  },
-  {
     "package": "@boazlai/n8n-nodes-vertex-ai",
     "version": "0.1.0",
     "nodePath": "dist/nodes/VertexAi/VertexAi.node.js",
@@ -5345,6 +5339,30 @@
     "icon": {
       "light": "assets/icons/community/68325cc5ec58e039aca2c536.svg",
       "dark": "assets/icons/community/60278e0eaad710d4ff75d11f.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "@c0d3bl1ck/n8n-nodes-shopware",
+    "version": "0.1.11",
+    "nodePath": "dist/nodes/ShopwareAdminNode/ShopwareAdminNode.node.js",
+    "displayName": "Shopware",
+    "icon": {
+      "light": "assets/icons/community/e4dac12bef7184fa558c5c2f.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "@c0d3bl1ck/n8n-nodes-shopware",
+    "version": "0.1.11",
+    "nodePath": "dist/nodes/ShopwareAdminTriggerNode/ShopwareAdminTriggerNode.node.js",
+    "displayName": "Shopware Trigger",
+    "icon": {
+      "light": "assets/icons/community/e4dac12bef7184fa558c5c2f.svg"
     },
     "categories": [],
     "subcategories": {},
@@ -5674,39 +5692,6 @@
         "Chat Models (Recommended)"
       ]
     },
-    "assetStatus": "ok"
-  },
-  {
-    "package": "@catalogicus-international/n8n-nodes-da-data",
-    "version": "0.3.1",
-    "nodePath": "dist/nodes/DaData/DaData.node.js",
-    "displayName": "DaData",
-    "icon": {
-      "light": "assets/icons/community/e0b4bd765f30634995b16a97.svg",
-      "dark": "assets/icons/community/e255bf267c9c1e64c7c950bc.svg"
-    },
-    "categories": [
-      "Sales",
-      "Productivity"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "@catalogicus-international/n8n-nodes-da-data",
-    "version": "0.3.1",
-    "nodePath": "dist/nodes/DaDataTool/DaDataTool.node.js",
-    "displayName": "DaData Tool",
-    "icon": {
-      "light": "assets/icons/community/e0b4bd765f30634995b16a97.svg",
-      "dark": "assets/icons/community/e255bf267c9c1e64c7c950bc.svg"
-    },
-    "categories": [
-      "AI",
-      "Sales",
-      "Productivity"
-    ],
-    "subcategories": {},
     "assetStatus": "ok"
   },
   {
@@ -6095,6 +6080,22 @@
       "dark": "assets/icons/community/2c7b97f7013b040e0f1cb8f6.svg"
     },
     "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "@chatbot-kit/n8n-nodes-ckit2",
+    "version": "0.2.0",
+    "nodePath": "dist/nodes/CKit2/CKit2.node.js",
+    "displayName": "CKit2",
+    "icon": {
+      "light": "assets/icons/community/f0ee71fe9a79ea55e512634f.svg",
+      "dark": "assets/icons/community/675264a8ce888a7eadac3b64.svg"
+    },
+    "categories": [
+      "Development",
+      "Developer Tools"
+    ],
     "subcategories": {},
     "assetStatus": "ok"
   },
@@ -7046,6 +7047,18 @@
     "displayName": "Generic API",
     "icon": {
       "light": "assets/icons/community/88b9772845775a76f2d1fb14.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "@corlabs-holding/n8n-nodes-resgata",
+    "version": "1.0.27",
+    "nodePath": "dist/nodes/Resgata/Resgata.node.js",
+    "displayName": "Resgata",
+    "icon": {
+      "light": "assets/icons/community/38e501380ded04eaa332baf5.svg"
     },
     "categories": [],
     "subcategories": {},
@@ -8935,6 +8948,54 @@
     "assetStatus": "no-assets"
   },
   {
+    "package": "@devanthonymax/n8n-nodes-gestorclientes",
+    "version": "0.8.3",
+    "nodePath": "dist/nodes/GestorClientesMax/GestorClientesMax.node.js",
+    "displayName": "Gestor Clientes Max",
+    "icon": {
+      "light": "assets/icons/community/b6aec3e5aa0c8481ac304b76.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "@devanthonymax/n8n-nodes-gestorclientes",
+    "version": "0.8.3",
+    "nodePath": "dist/nodes/GestorClientesMax/GestorClientesMaxAgendamento.node.js",
+    "displayName": "Gestor Clientes Max - Agendamento",
+    "icon": {
+      "light": "assets/icons/community/b6aec3e5aa0c8481ac304b76.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "@devanthonymax/n8n-nodes-gestorclientes",
+    "version": "0.8.3",
+    "nodePath": "dist/nodes/GestorClientesMax/GestorClientesMaxCliente.node.js",
+    "displayName": "Gestor Clientes Max - Cliente",
+    "icon": {
+      "light": "assets/icons/community/b6aec3e5aa0c8481ac304b76.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "@devanthonymax/n8n-nodes-gestorclientes",
+    "version": "0.8.3",
+    "nodePath": "dist/nodes/GestorClientesMax/GestorClientesMaxFinancas.node.js",
+    "displayName": "Gestor Clientes Max - Finanças",
+    "icon": {
+      "light": "assets/icons/community/b6aec3e5aa0c8481ac304b76.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
     "package": "@deviobr/n8n-nodes-rdstation",
     "version": "0.3.1",
     "nodePath": "dist/nodes/RdStation/RdStation.node.js",
@@ -8964,6 +9025,18 @@
       "Development",
       "Developer Tools"
     ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "@devo_ankit/n8n-nodes-chrome-cdp",
+    "version": "1.0.0",
+    "nodePath": "dist/nodes/ChromeCdp/ChromeCdp.node.js",
+    "displayName": "Chrome CDP",
+    "icon": {
+      "light": "assets/icons/community/9f1e08ddf49c11e5bd069295.svg"
+    },
+    "categories": [],
     "subcategories": {},
     "assetStatus": "ok"
   },
@@ -9872,6 +9945,21 @@
     "assetStatus": "ok"
   },
   {
+    "package": "@emotionlogic/n8n-nodes-emotionlogic",
+    "version": "1.0.0",
+    "nodePath": "dist/nodes/EmotionLogic/EmotionLogic.node.js",
+    "displayName": "EmotionLogic",
+    "icon": {
+      "light": "assets/icons/community/86b052435c05acdf089196d1.svg"
+    },
+    "categories": [
+      "Communication",
+      "Analytics"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
     "package": "@empirio-ai/n8n-nodes-empirio-ai",
     "version": "0.3.0",
     "nodePath": "dist/nodes/EmpirioAi/EmpirioAi.node.js",
@@ -10687,18 +10775,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "@ffhub/n8n-nodes-ffhub",
-    "version": "0.2.2",
-    "nodePath": "dist/nodes/FFHub/FFHub.node.js",
-    "displayName": "FFHub",
-    "icon": {
-      "light": "assets/icons/community/f34278d6b752c88f06c0d7b3.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
     "package": "@ffmpeg-micro/n8n-nodes-ffmpeg-micro",
     "version": "0.2.3",
     "nodePath": "dist/nodes/FfmpegMicro/FfmpegMicro.node.js",
@@ -10808,7 +10884,7 @@
   },
   {
     "package": "@firetell/n8n-nodes-firetell",
-    "version": "1.0.3",
+    "version": "1.1.0",
     "nodePath": "dist/nodes/Firetell/Firetell.node.js",
     "displayName": "Firetell",
     "icon": {
@@ -10824,7 +10900,7 @@
   },
   {
     "package": "@firetell/n8n-nodes-firetell",
-    "version": "1.0.3",
+    "version": "1.1.0",
     "nodePath": "dist/nodes/Firetell/FiretellTrigger.node.js",
     "displayName": "Firetell Trigger",
     "icon": {
@@ -11733,18 +11809,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "@ggomez91npm/n8n-nodes-claude-code",
-    "version": "0.8.0",
-    "nodePath": "dist/nodes/Claude/Claude.node.js",
-    "displayName": "Claude Code",
-    "icon": {
-      "light": "assets/icons/community/76faeef450cb932879ea5ade.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
     "package": "@ghntech/n8n-nodes-gtalk",
     "version": "0.2.8",
     "nodePath": "dist/nodes/GhntechGtalk/GhntechGtalk.node.js",
@@ -12241,30 +12305,6 @@
     "displayName": "ManyChat Router - Growsales AI",
     "icon": {
       "light": "assets/icons/community/b15c987176a2d4b8ef58c52b.png"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "@growsalesai/n8n-nodes-supermemory",
-    "version": "0.3.4",
-    "nodePath": "dist/nodes/Supermemory/Supermemory.node.js",
-    "displayName": "Supermemory - Growsales AI",
-    "icon": {
-      "light": "assets/icons/community/b11cc6246164e4991f5856ce.png"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "@growsalesai/n8n-nodes-supermemory",
-    "version": "0.3.4",
-    "nodePath": "dist/nodes/Supermemory/SupermemoryChatMemory.node.js",
-    "displayName": "Supermemory Chat Memory",
-    "icon": {
-      "light": "assets/icons/community/b11cc6246164e4991f5856ce.png"
     },
     "categories": [],
     "subcategories": {},
@@ -13063,6 +13103,42 @@
     },
     "categories": [],
     "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "@humangent/n8n-nodes-humangent",
+    "version": "0.1.0",
+    "nodePath": "dist/nodes/Humangent/Humangent.node.js",
+    "displayName": "Humangent",
+    "icon": {
+      "light": "assets/icons/community/16ebccbe426dd9146c2c4a9e.svg"
+    },
+    "categories": [
+      "HITL"
+    ],
+    "subcategories": {
+      "HITL": [
+        "Human in the Loop"
+      ]
+    },
+    "assetStatus": "ok"
+  },
+  {
+    "package": "@humangent/n8n-nodes-humangent",
+    "version": "0.1.0",
+    "nodePath": "dist/nodes/HumangentContinue/HumangentContinue.node.js",
+    "displayName": "Humangent Continue",
+    "icon": {
+      "light": "assets/icons/community/16ebccbe426dd9146c2c4a9e.svg"
+    },
+    "categories": [
+      "HITL"
+    ],
+    "subcategories": {
+      "HITL": [
+        "Human in the Loop"
+      ]
+    },
     "assetStatus": "ok"
   },
   {
@@ -13945,6 +14021,21 @@
     "assetStatus": "ok"
   },
   {
+    "package": "@j2i/n8n-nodes-j2i",
+    "version": "1.0.2",
+    "nodePath": "dist/nodes/Jsontoimg/Jsontoimg.node.js",
+    "displayName": "jsontoimg",
+    "icon": {
+      "light": "assets/icons/community/29d2b5eb8e211fb8f8784d9b.svg",
+      "dark": "assets/icons/community/29d2b5eb8e211fb8f8784d9b.svg"
+    },
+    "categories": [
+      "Marketing & Content"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
     "package": "@jacobwoodward/n8n-nodes-smartsuite",
     "version": "0.12.9",
     "nodePath": "dist/nodes/SmartSuite/SmartSuite.node.js",
@@ -14187,6 +14278,42 @@
         "WordPress"
       ]
     },
+    "assetStatus": "ok"
+  },
+  {
+    "package": "@jnymmt/n8n-nodes-ffmpeg",
+    "version": "0.7.1",
+    "nodePath": "dist/nodes/AudioConvert/AudioConvert.node.js",
+    "displayName": "Audio Convert",
+    "icon": {
+      "light": "assets/icons/community/32ac9da7f397295be52fa12a.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "@jnymmt/n8n-nodes-ffmpeg",
+    "version": "0.7.1",
+    "nodePath": "dist/nodes/Ffmpeg/Ffmpeg.node.js",
+    "displayName": "FFmpeg",
+    "icon": {
+      "light": "assets/icons/community/fe7ed00a42e5cbe3be90bb7a.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "@jnymmt/n8n-nodes-ffmpeg",
+    "version": "0.7.1",
+    "nodePath": "dist/nodes/UrlToBinary/UrlToBinary.node.js",
+    "displayName": "URL to Binary",
+    "icon": {
+      "light": "assets/icons/community/a46486b17bf35ba138d785d3.svg"
+    },
+    "categories": [],
+    "subcategories": {},
     "assetStatus": "ok"
   },
   {
@@ -14479,6 +14606,35 @@
     "icon": {
       "light": "assets/icons/community/89124ff7656ab513e2ba542d.svg",
       "dark": "assets/icons/community/30fe5245e98b0f62073d2627.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "@jsoma/n8n-nodes-opik",
+    "version": "0.1.17",
+    "nodePath": "dist/nodes/Opik/Opik.node.js",
+    "displayName": "Opik",
+    "icon": {
+      "light": "assets/icons/community/f0ee71fe9a79ea55e512634f.svg",
+      "dark": "assets/icons/community/675264a8ce888a7eadac3b64.svg"
+    },
+    "categories": [
+      "Artificial Intelligence",
+      "Developer Tools"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "@jsoma/n8n-nodes-opik",
+    "version": "0.1.17",
+    "nodePath": "dist/nodes/Opik/OpikAgentLogger.node.js",
+    "displayName": "Opik Agent Logger",
+    "icon": {
+      "light": "assets/icons/community/f0ee71fe9a79ea55e512634f.svg",
+      "dark": "assets/icons/community/675264a8ce888a7eadac3b64.svg"
     },
     "categories": [],
     "subcategories": {},
@@ -14861,7 +15017,7 @@
   },
   {
     "package": "@kinetune/n8n-nodes-kinetune",
-    "version": "6.12.0",
+    "version": "7.0.0",
     "nodePath": "dist/nodes/Kinetune/Kinetune.node.js",
     "displayName": "Kinetune",
     "icon": {
@@ -14899,18 +15055,6 @@
     "categories": [
       "Communication"
     ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "@kiroboio/n8n-nodes-smart-transaction",
-    "version": "0.1.1",
-    "nodePath": "dist/nodes/EthereumWallet/EthereumWallet.node.js",
-    "displayName": "Ethereum Wallet",
-    "icon": {
-      "light": "assets/icons/community/bca3d048a72be3999c68cb15.svg"
-    },
-    "categories": [],
     "subcategories": {},
     "assetStatus": "ok"
   },
@@ -16868,6 +17012,30 @@
     "assetStatus": "ok"
   },
   {
+    "package": "@loopsaaage/n8n-nodes-form-trigger",
+    "version": "0.3.9",
+    "nodePath": "dist/nodes/FormTrigger/FormTrigger.node.js",
+    "displayName": "Form Trigger",
+    "icon": {
+      "light": "assets/icons/community/973b7f310ce70e4cebbba809.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "@loopsaaage/n8n-nodes-form-trigger",
+    "version": "0.3.9",
+    "nodePath": "dist/nodes/RichFormTrigger/RichFormTrigger.node.js",
+    "displayName": "Rich Form Trigger",
+    "icon": {
+      "light": "assets/icons/community/a2ef49a78161a0ed36c36ca5.png"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
     "package": "@loopthink/n8n-nodes-loopthink",
     "version": "0.18.2",
     "nodePath": "dist/nodes/Loopthink/Loopthink.node.js",
@@ -17541,18 +17709,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "@manu15/n8n-nodes-stability-ai",
-    "version": "0.1.3",
-    "nodePath": "dist/nodes/StabilityAi/StabilityAi.node.js",
-    "displayName": "Stability AI",
-    "icon": {
-      "light": "assets/icons/community/bb322e495dd282f48ab43563.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
     "package": "@manyreach/n8n-nodes-manyreach",
     "version": "0.4.6",
     "nodePath": "dist/nodes/Manyreach/Manyreach.node.js",
@@ -18141,6 +18297,22 @@
     "assetStatus": "ok"
   },
   {
+    "package": "@mephistojb/n8n-nodes-lmstudio",
+    "version": "0.1.11",
+    "nodePath": "dist/nodes/LmStudio/LmStudio.node.js",
+    "displayName": "LM Studio",
+    "icon": {
+      "light": "assets/icons/community/62f8e1522b2d004931076894.svg",
+      "dark": "assets/icons/community/d17efae8fc080820aff4a94c.svg"
+    },
+    "categories": [
+      "Ai",
+      "Development"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
     "package": "@mercadopago/n8n-nodes-mercadopago",
     "version": "0.3.6",
     "nodePath": "dist/nodes/MercadoPago/MercadoPago.node.js",
@@ -18638,44 +18810,6 @@
       "Finance & Accounting"
     ],
     "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "@mochila/n8n-nodes-jetnet",
-    "version": "0.2.2",
-    "nodePath": "dist/nodes/JetNet/JetNet.node.js",
-    "displayName": "JetNet",
-    "icon": {
-      "light": "assets/icons/community/145f7fc6169b224a0eed9ea6.svg"
-    },
-    "categories": [
-      "Data & Storage",
-      "Development"
-    ],
-    "subcategories": {
-      "Data & Storage": [
-        "Databases",
-        "Data Analysis"
-      ]
-    },
-    "assetStatus": "ok"
-  },
-  {
-    "package": "@mochila/n8n-nodes-jetnet",
-    "version": "0.2.2",
-    "nodePath": "dist/nodes/JetNetTool/JetNetTool.node.js",
-    "displayName": "JetNet Tool",
-    "icon": {
-      "light": "assets/icons/community/145f7fc6169b224a0eed9ea6.svg"
-    },
-    "categories": [
-      "AI"
-    ],
-    "subcategories": {
-      "AI": [
-        "Tools"
-      ]
-    },
     "assetStatus": "ok"
   },
   {
@@ -19674,70 +19808,6 @@
     },
     "categories": [
       "Utility"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "@nalpeiron/n8n-nodes-nalpeiron",
-    "version": "1.1.1",
-    "nodePath": "dist/nodes/Nalpeiron/Zengain/NalpeironZengain.node.js",
-    "displayName": "Nalpeiron Zengain",
-    "icon": {
-      "light": "assets/icons/community/4c603e55ece648b41c3ce780.svg"
-    },
-    "categories": [
-      "Analytics & Tracking",
-      "Developer Tools",
-      "CRM"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "@nalpeiron/n8n-nodes-nalpeiron",
-    "version": "1.1.1",
-    "nodePath": "dist/nodes/Nalpeiron/Zengain/NalpeironZengainTrigger.node.js",
-    "displayName": "Nalpeiron Zengain Trigger",
-    "icon": {
-      "light": "assets/icons/community/4c603e55ece648b41c3ce780.svg"
-    },
-    "categories": [
-      "Analytics & Tracking",
-      "Developer Tools",
-      "CRM"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "@nalpeiron/n8n-nodes-nalpeiron",
-    "version": "1.1.1",
-    "nodePath": "dist/nodes/Nalpeiron/Zentitle2/NalpeironZentitle2.node.js",
-    "displayName": "Nalpeiron Zentitle2",
-    "icon": {
-      "light": "assets/icons/community/2755b70b4c50ebb3685ac2ba.svg"
-    },
-    "categories": [
-      "Analytics & Tracking",
-      "Developer Tools",
-      "CRM"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "@nalpeiron/n8n-nodes-nalpeiron",
-    "version": "1.1.1",
-    "nodePath": "dist/nodes/Nalpeiron/Zentitle2/NalpeironZentitle2Trigger.node.js",
-    "displayName": "Nalpeiron Zentitle2 Trigger",
-    "icon": {
-      "light": "assets/icons/community/2755b70b4c50ebb3685ac2ba.svg"
-    },
-    "categories": [
-      "Analytics & Tracking",
-      "Developer Tools",
-      "CRM"
     ],
     "subcategories": {},
     "assetStatus": "ok"
@@ -21751,18 +21821,6 @@
     "assetStatus": "no-assets"
   },
   {
-    "package": "@paxa_terminator/n8n-nodes-kie-llm",
-    "version": "1.0.3",
-    "nodePath": "dist/nodes/KieAi/KieAi.node.js",
-    "displayName": "Kie.ai Chat Model",
-    "icon": {
-      "light": "assets/icons/community/ac25372f7a1e782ff7e081f2.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
     "package": "@paywatchglobal/n8n-nodes-azure-cosmos-plus",
     "version": "0.2.2",
     "nodePath": "dist/nodes/AzureCosmosPlus/AzureCosmosPlus.node.js",
@@ -21880,23 +21938,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "@pdfless/n8n-nodes-pdfless",
-    "version": "1.1.0",
-    "nodePath": "dist/nodes/Pdfless/Pdfless.node.js",
-    "displayName": "Pdfless",
-    "icon": {
-      "light": "assets/icons/community/2b5313ee523941b09133ebc6.svg",
-      "dark": "assets/icons/community/d82be03c5ef5670a8d6fca82.svg"
-    },
-    "categories": [
-      "Development",
-      "Utility",
-      "Productivity"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
     "package": "@pdfrest/n8n-nodes-pdfrest",
     "version": "0.2.0",
     "nodePath": "dist/nodes/PdfRest/PdfRest.node.js",
@@ -21910,6 +21951,16 @@
     ],
     "subcategories": {},
     "assetStatus": "ok"
+  },
+  {
+    "package": "@pdkkid/n8n-nodes-nginx-proxy-manager",
+    "version": "1.0.7",
+    "nodePath": "dist/nodes/NginxProxyManager/NginxProxyManager.node.js",
+    "displayName": "Nginx Proxy Manager",
+    "icon": {},
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "no-assets"
   },
   {
     "package": "@peal-social/n8n-nodes-peal",
@@ -22596,7 +22647,7 @@
   },
   {
     "package": "@postdot/n8n-nodes-postdot",
-    "version": "0.1.0-alpha.6",
+    "version": "0.1.0",
     "nodePath": "dist/nodes/Postdot/Postdot.node.js",
     "displayName": "Postdot",
     "icon": {
@@ -22611,7 +22662,7 @@
   },
   {
     "package": "@postdot/n8n-nodes-postdot",
-    "version": "0.1.0-alpha.6",
+    "version": "0.1.0",
     "nodePath": "dist/nodes/PostdotTrigger/PostdotTrigger.node.js",
     "displayName": "Postdot Trigger",
     "icon": {
@@ -23163,30 +23214,6 @@
       "Utility",
       "Communication"
     ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "@quire-io/n8n-nodes-quire",
-    "version": "0.1.2",
-    "nodePath": "dist/nodes/Quire/Quire.node.js",
-    "displayName": "Quire",
-    "icon": {
-      "light": "assets/icons/community/6bc4cfd08fce3a5088e8cad7.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "@quire-io/n8n-nodes-quire",
-    "version": "0.1.2",
-    "nodePath": "dist/nodes/Quire/QuireTrigger.node.js",
-    "displayName": "Quire Trigger",
-    "icon": {
-      "light": "assets/icons/community/6bc4cfd08fce3a5088e8cad7.svg"
-    },
-    "categories": [],
     "subcategories": {},
     "assetStatus": "ok"
   },
@@ -24335,32 +24362,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "@rjsebening/n8n-nodes-vibetrack",
-    "version": "0.1.1",
-    "nodePath": "dist/nodes/Vibetrack/Vibetrack.node.js",
-    "displayName": "VibeTrack",
-    "icon": {
-      "light": "assets/icons/community/ef24f7a641680a1ab673e1c7.svg",
-      "dark": "assets/icons/community/3da86bd19be7ccf25cb196f8.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "@rjsebening/n8n-nodes-vibetrack",
-    "version": "0.1.1",
-    "nodePath": "dist/nodes/VibetrackTrigger/VibetrackTrigger.node.js",
-    "displayName": "VibeTrack Trigger",
-    "icon": {
-      "light": "assets/icons/community/ef24f7a641680a1ab673e1c7.svg",
-      "dark": "assets/icons/community/3da86bd19be7ccf25cb196f8.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
     "package": "@rlquilez/n8n-nodes-openai-litellm",
     "version": "1.0.22",
     "nodePath": "dist/nodes/LmChatOpenAiLitellm/LmChatOpenAiLitellm.node.js",
@@ -24522,7 +24523,7 @@
   },
   {
     "package": "@roxyapi/n8n-nodes-roxyapi",
-    "version": "1.0.36",
+    "version": "1.0.37",
     "nodePath": "dist/nodes/RoxyApi/RoxyApi.node.js",
     "displayName": "RoxyAPI",
     "icon": {
@@ -25329,6 +25330,58 @@
     "displayName": "ServiceM8 Trigger",
     "icon": {
       "light": "assets/icons/community/a3359aca25c545dcf3ec4a52.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "@setup-automatizado/n8n-nodes-zedaapi",
+    "version": "0.3.1",
+    "nodePath": "dist/nodes/ZedaApi/ZedaApi.node.js",
+    "displayName": "Ze da API",
+    "icon": {
+      "light": "assets/icons/community/b30809285e3b9228d080eed6.svg",
+      "dark": "assets/icons/community/049f192ff3d4bc1f0f840c0d.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "@setup-automatizado/n8n-nodes-zedaapi",
+    "version": "0.3.1",
+    "nodePath": "dist/nodes/ZedaApi/ZedaApiSendAndWait.node.js",
+    "displayName": "Ze da API Chat",
+    "icon": {
+      "light": "assets/icons/community/b30809285e3b9228d080eed6.svg",
+      "dark": "assets/icons/community/049f192ff3d4bc1f0f840c0d.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "@setup-automatizado/n8n-nodes-zedaapi",
+    "version": "0.3.1",
+    "nodePath": "dist/nodes/ZedaApi/ZedaApiChatTrigger.node.js",
+    "displayName": "Ze da API Chat Trigger",
+    "icon": {
+      "light": "assets/icons/community/b30809285e3b9228d080eed6.svg",
+      "dark": "assets/icons/community/049f192ff3d4bc1f0f840c0d.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "@setup-automatizado/n8n-nodes-zedaapi",
+    "version": "0.3.1",
+    "nodePath": "dist/nodes/ZedaApi/ZedaApiTrigger.node.js",
+    "displayName": "Ze da API Trigger",
+    "icon": {
+      "light": "assets/icons/community/b30809285e3b9228d080eed6.svg",
+      "dark": "assets/icons/community/049f192ff3d4bc1f0f840c0d.svg"
     },
     "categories": [],
     "subcategories": {},
@@ -26549,18 +26602,6 @@
     "displayName": "Autotask",
     "icon": {
       "light": "assets/icons/community/53cecf258fb37c2b11dc8453.png"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "@spellminer/n8n-nodes-threatlocker",
-    "version": "1.0.7",
-    "nodePath": "dist/nodes/ThreatLocker/ThreatLocker.node.js",
-    "displayName": "ThreatLocker",
-    "icon": {
-      "light": "assets/icons/community/55f4a2a6dca1438803479f57.svg"
     },
     "categories": [],
     "subcategories": {},
@@ -29561,16 +29602,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "@velocity-bpa/n8n-nodes-solana",
-    "version": "1.0.0",
-    "nodePath": "dist/nodes/Solana/Solana.node.js",
-    "displayName": "Solana",
-    "icon": {},
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "no-assets"
-  },
-  {
     "package": "@velocity-bpa/n8n-nodes-xdc",
     "version": "1.0.0",
     "nodePath": "dist/nodes/Xdc/Xdc.node.js",
@@ -29899,6 +29930,42 @@
     "assetStatus": "ok"
   },
   {
+    "package": "@vocantai/n8n-nodes-translation-vocantai",
+    "version": "1.0.3",
+    "nodePath": "dist/nodes/VocantAI.node.js",
+    "displayName": "Vocant AI",
+    "icon": {
+      "light": "assets/icons/community/a2130a0221d840224b23a400.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "@vocantai/n8n-nodes-translation-vocantai",
+    "version": "1.0.3",
+    "nodePath": "dist/nodes/VocantAITrigger.node.js",
+    "displayName": "Vocant AI Callback",
+    "icon": {
+      "light": "assets/icons/community/a2130a0221d840224b23a400.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "@vocantai/n8n-nodes-translation-vocantai",
+    "version": "1.0.3",
+    "nodePath": "dist/nodes/VocantAIOrchestrator.node.js",
+    "displayName": "VocantAI Speech-to-Text",
+    "icon": {
+      "light": "assets/icons/community/a2130a0221d840224b23a400.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
     "package": "@voice-ai-labs/n8n-nodes-voice-ai",
     "version": "1.0.4",
     "nodePath": "dist/nodes/VoiceAi/VoiceAi.node.js",
@@ -30190,6 +30257,18 @@
       "Utility",
       "Miscellaneous"
     ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "@waywake/n8n-nodes-wdt-api",
+    "version": "0.2.3",
+    "nodePath": "dist/nodes/WangDianApi/WangDianApi.node.js",
+    "displayName": "WangDian API",
+    "icon": {
+      "light": "assets/icons/community/d9937df74aafbdf9eefa7e3e.svg"
+    },
+    "categories": [],
     "subcategories": {},
     "assetStatus": "ok"
   },
@@ -30599,7 +30678,7 @@
   },
   {
     "package": "@wiro-ai/n8n-nodes-wiro",
-    "version": "1.0.4",
+    "version": "1.0.5",
     "nodePath": "dist/nodes/Wiro/Wiro.node.js",
     "displayName": "Wiro AI",
     "icon": {
@@ -30752,7 +30831,7 @@
   },
   {
     "package": "@workbuddy/n8n-nodes-workbuddy-vnext",
-    "version": "1.0.207",
+    "version": "1.0.208",
     "nodePath": "dist/nodes/WorkBuddy/WorkBuddyTrigger.node.js",
     "displayName": "WorkBuddy Trigger",
     "icon": {},
@@ -31063,6 +31142,22 @@
     "categories": [
       "Development",
       "Utility"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "@yudhaputrama/n8n-nodes-midtrans",
+    "version": "0.1.3",
+    "nodePath": "dist/nodes/MidtransSnap/MidtransSnap.node.js",
+    "displayName": "Midtrans SNAP",
+    "icon": {
+      "light": "assets/icons/community/a8f2bf5fd45c695fa023c517.svg"
+    },
+    "categories": [
+      "Finance",
+      "Payment",
+      "Developer Tools"
     ],
     "subcategories": {},
     "assetStatus": "ok"
@@ -31773,34 +31868,6 @@
     },
     "categories": [
       "Data & Storage"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "@zohosign/n8n-nodes-sign",
-    "version": "1.0.3",
-    "nodePath": "dist/nodes/ZohoSign/ZohoSign.node.js",
-    "displayName": "Zoho Sign",
-    "icon": {
-      "light": "assets/icons/community/4d1891e6496128a2e8b03417.svg"
-    },
-    "categories": [
-      "transform"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "@zohosign/n8n-nodes-sign",
-    "version": "1.0.3",
-    "nodePath": "dist/nodes/ZohoSign/ZohoSignTrigger.node.js",
-    "displayName": "Zoho Sign Trigger",
-    "icon": {
-      "light": "assets/icons/community/4d1891e6496128a2e8b03417.svg"
-    },
-    "categories": [
-      "transform"
     ],
     "subcategories": {},
     "assetStatus": "ok"
@@ -33862,7 +33929,7 @@
   },
   {
     "package": "n8n-nodes-agentsearch",
-    "version": "0.8.0",
+    "version": "0.8.1",
     "nodePath": "dist/nodes/AgentSearch/AgentSearch.node.js",
     "displayName": "AgentSearch",
     "icon": {
@@ -34500,6 +34567,18 @@
     "assetStatus": "ok"
   },
   {
+    "package": "n8n-nodes-airtop-captcha-monitor",
+    "version": "0.1.13",
+    "nodePath": "dist/nodes/AirtopCaptchaMonitor.node.js",
+    "displayName": "Airtop Captcha Monitor",
+    "icon": {
+      "light": "assets/icons/community/c1de9be6381adf1da15aefc4.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
     "package": "n8n-nodes-airyschat",
     "version": "0.7.7",
     "nodePath": "dist/nodes/AirysChat/AirysChat.node.js",
@@ -34972,6 +35051,24 @@
     },
     "categories": [],
     "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-aliyun-oss-vector",
+    "version": "0.2.43",
+    "nodePath": "dist/nodes/AliyunOssVector/AliyunOssVector.node.js",
+    "displayName": "Aliyun OSS Vector Store",
+    "icon": {
+      "light": "assets/icons/community/ed68c731c992575d08d0d36c.svg"
+    },
+    "categories": [
+      "AI"
+    ],
+    "subcategories": {
+      "AI": [
+        "Vector Stores"
+      ]
+    },
     "assetStatus": "ok"
   },
   {
@@ -35943,12 +36040,12 @@
   },
   {
     "package": "n8n-nodes-anypress",
-    "version": "0.2.0",
+    "version": "0.2.1",
     "nodePath": "dist/nodes/AnyPress/AnyPress.node.js",
     "displayName": "AnyPress",
     "icon": {
-      "light": "assets/icons/community/f505f5db74baed5c79967ad5.svg",
-      "dark": "assets/icons/community/78e98d04300753196db91687.svg"
+      "light": "assets/icons/community/bbb8e464bda852b781033125.svg",
+      "dark": "assets/icons/community/bbb8e464bda852b781033125.svg"
     },
     "categories": [
       "Development",
@@ -35959,12 +36056,12 @@
   },
   {
     "package": "n8n-nodes-anypress",
-    "version": "0.2.0",
+    "version": "0.2.1",
     "nodePath": "dist/nodes/AnyPressTrigger/AnyPressTrigger.node.js",
     "displayName": "AnyPress Trigger",
     "icon": {
-      "light": "assets/icons/community/f505f5db74baed5c79967ad5.svg",
-      "dark": "assets/icons/community/78e98d04300753196db91687.svg"
+      "light": "assets/icons/community/bbb8e464bda852b781033125.svg",
+      "dark": "assets/icons/community/bbb8e464bda852b781033125.svg"
     },
     "categories": [
       "Development",
@@ -37207,18 +37304,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "n8n-nodes-ari-miro-board-pdf",
-    "version": "0.3.1",
-    "nodePath": "dist/nodes/MiroBoardPdf/MiroBoardPdf.node.js",
-    "displayName": "ARI Miro Board Export",
-    "icon": {
-      "light": "assets/icons/community/ef75f64e0aea9575d40fd7bf.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
     "package": "n8n-nodes-arionpay",
     "version": "2.0.0",
     "nodePath": "dist/nodes/ArionPay/ArionPay.node.js",
@@ -38361,6 +38446,110 @@
     "displayName": "Avisa App",
     "icon": {
       "light": "assets/icons/community/8564040c50d7381856ece50d.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-avito",
+    "version": "0.4.1",
+    "nodePath": "dist/nodes/avito/GetToken.node.js",
+    "displayName": "Avito Get Token",
+    "icon": {
+      "light": "assets/icons/community/063803b1b49991cc6fc28195.svg",
+      "dark": "assets/icons/community/063803b1b49991cc6fc28195.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-avito",
+    "version": "0.4.1",
+    "nodePath": "dist/nodes/avito/HandleAvitoMessage.node.js",
+    "displayName": "Avito Handle Message",
+    "icon": {
+      "light": "assets/icons/community/063803b1b49991cc6fc28195.svg",
+      "dark": "assets/icons/community/063803b1b49991cc6fc28195.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-avito",
+    "version": "0.4.1",
+    "nodePath": "dist/nodes/avito/SendMessage.node.js",
+    "displayName": "Avito Send Message",
+    "icon": {
+      "light": "assets/icons/community/063803b1b49991cc6fc28195.svg",
+      "dark": "assets/icons/community/063803b1b49991cc6fc28195.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-avito",
+    "version": "0.4.1",
+    "nodePath": "dist/nodes/avito/AddAvitoWebhook.node.js",
+    "displayName": "Avito Token",
+    "icon": {
+      "light": "assets/icons/community/063803b1b49991cc6fc28195.svg",
+      "dark": "assets/icons/community/063803b1b49991cc6fc28195.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-avito",
+    "version": "0.4.1",
+    "nodePath": "dist/nodes/avito/AvitoUploadImageNEW.node.js",
+    "displayName": "Token",
+    "icon": {
+      "light": "assets/icons/community/063803b1b49991cc6fc28195.svg",
+      "dark": "assets/icons/community/063803b1b49991cc6fc28195.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-avito",
+    "version": "0.4.1",
+    "nodePath": "dist/nodes/avito/GetVoiceMessage.node.js",
+    "displayName": "Token",
+    "icon": {
+      "light": "assets/icons/community/063803b1b49991cc6fc28195.svg",
+      "dark": "assets/icons/community/063803b1b49991cc6fc28195.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-avito",
+    "version": "0.4.1",
+    "nodePath": "dist/nodes/avito/ReadChat.node.js",
+    "displayName": "Token",
+    "icon": {
+      "light": "assets/icons/community/063803b1b49991cc6fc28195.svg",
+      "dark": "assets/icons/community/063803b1b49991cc6fc28195.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-avito",
+    "version": "0.4.1",
+    "nodePath": "dist/nodes/avito/GetMessages.node.js",
+    "displayName": "User id",
+    "icon": {
+      "light": "assets/icons/community/063803b1b49991cc6fc28195.svg",
+      "dark": "assets/icons/community/063803b1b49991cc6fc28195.svg"
     },
     "categories": [],
     "subcategories": {},
@@ -39564,6 +39753,21 @@
       "dark": "assets/icons/community/40a3a6c26d05267cca1a4c9b.svg"
     },
     "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-becda",
+    "version": "0.1.2",
+    "nodePath": "dist/nodes/Becda/Becda.node.js",
+    "displayName": "Becda",
+    "icon": {
+      "light": "assets/icons/community/2f5c9b814b0aab1281adbef2.svg",
+      "dark": "assets/icons/community/3bd6a586cf5f7ff3aa726690.svg"
+    },
+    "categories": [
+      "Miscellaneous"
+    ],
     "subcategories": {},
     "assetStatus": "ok"
   },
@@ -40826,18 +41030,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "n8n-nodes-bluelinky",
-    "version": "1.1.0",
-    "nodePath": "dist/Nodes/BlueLinky/BlueLinky.node.js",
-    "displayName": "BlueLinky",
-    "icon": {
-      "light": "assets/icons/community/7f720426c62c8145dec2d15b.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
     "package": "n8n-nodes-bluereacher",
     "version": "0.1.1",
     "nodePath": "dist/nodes/BlueReacher/BlueReacher.node.js",
@@ -41326,18 +41518,6 @@
     "displayName": "Social Media Post",
     "icon": {
       "light": "assets/icons/community/8bd6f2576497b7272099d8cf.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-bozonx-stt-gateway-microservice",
-    "version": "1.4.0",
-    "nodePath": "dist/nodes/SttGateway/BozonxSttGateway.node.js",
-    "displayName": "STT Gateway",
-    "icon": {
-      "light": "assets/icons/community/793c428c68759d0aa9aab470.svg"
     },
     "categories": [],
     "subcategories": {},
@@ -43397,7 +43577,7 @@
   },
   {
     "package": "n8n-nodes-cashwerk",
-    "version": "1.9.0",
+    "version": "1.10.0",
     "nodePath": "dist/nodes/Cashwerk/Cashwerk.node.js",
     "displayName": "cashwerk",
     "icon": {
@@ -43410,7 +43590,7 @@
   },
   {
     "package": "n8n-nodes-cashwerk",
-    "version": "1.9.0",
+    "version": "1.10.0",
     "nodePath": "dist/nodes/Cashwerk/CashwerkTrigger.node.js",
     "displayName": "cashwerk Trigger",
     "icon": {
@@ -43759,22 +43939,6 @@
     "categories": [
       "Analytics",
       "Productivity"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-chartomodo",
-    "version": "0.1.0",
-    "nodePath": "dist/nodes/ChartOmodo/ChartOmodo.node.js",
-    "displayName": "ChartOmodo",
-    "icon": {
-      "light": "assets/icons/community/ae8f86cf08c4aa633c09d056.svg",
-      "dark": "assets/icons/community/3c5fefbd07af71094c646641.svg"
-    },
-    "categories": [
-      "Data & Storage",
-      "Analytics"
     ],
     "subcategories": {},
     "assetStatus": "ok"
@@ -44855,28 +45019,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "n8n-nodes-claude-sdk",
-    "version": "0.1.1",
-    "nodePath": "dist/nodes/LmChatClaudeCode/LmChatClaudeCode.node.js",
-    "displayName": "Claude Code Agent",
-    "icon": {
-      "light": "assets/icons/community/cb96772b10fc007a24b41768.svg"
-    },
-    "categories": [
-      "AI"
-    ],
-    "subcategories": {
-      "AI": [
-        "Language Models",
-        "Root Nodes"
-      ],
-      "Language Models": [
-        "Chat Models (Recommended)"
-      ]
-    },
-    "assetStatus": "ok"
-  },
-  {
     "package": "n8n-nodes-claude-sdk-agent",
     "version": "1.9.4",
     "nodePath": "dist/nodes/ClaudeAgent/ClaudeAgent.node.js",
@@ -44950,7 +45092,7 @@
   },
   {
     "package": "n8n-nodes-cleanedweb",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "nodePath": "dist/nodes/CleanedWeb/CleanedWeb.node.js",
     "displayName": "CleanedWeb",
     "icon": {
@@ -45061,38 +45203,6 @@
     "categories": [
       "Finance & Accounting",
       "Data & Storage"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-clerra",
-    "version": "0.1.0",
-    "nodePath": "dist/nodes/Clerra/Clerra.node.js",
-    "displayName": "Clerra",
-    "icon": {
-      "light": "assets/icons/community/9000f9f9e73fbf9f6919fad0.svg",
-      "dark": "assets/icons/community/20b92eb1f7a4f1f27ab679d1.svg"
-    },
-    "categories": [
-      "Productivity",
-      "Finance & Accounting"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-clerra",
-    "version": "0.1.0",
-    "nodePath": "dist/nodes/Clerra/ClerraTrigger.node.js",
-    "displayName": "Clerra Trigger",
-    "icon": {
-      "light": "assets/icons/community/9000f9f9e73fbf9f6919fad0.svg",
-      "dark": "assets/icons/community/20b92eb1f7a4f1f27ab679d1.svg"
-    },
-    "categories": [
-      "Productivity",
-      "Finance & Accounting"
     ],
     "subcategories": {},
     "assetStatus": "ok"
@@ -47950,6 +48060,39 @@
     "assetStatus": "ok"
   },
   {
+    "package": "n8n-nodes-cloudflare-d1",
+    "version": "0.5.8",
+    "nodePath": "dist/nodes/CloudflareD1/CloudflareD1.node.js",
+    "displayName": "Cloudflare D1",
+    "icon": {
+      "light": "assets/icons/community/78ff237953074c0acd6a72fd.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-cloudflare-d1",
+    "version": "0.5.8",
+    "nodePath": "dist/nodes/CloudflareD1ChatMemory/CloudflareD1ChatMemory.node.js",
+    "displayName": "Cloudflare D1 Chat Memory",
+    "icon": {
+      "light": "assets/icons/community/6cf299fb89fdd5e9814ce9a5.svg"
+    },
+    "categories": [
+      "AI"
+    ],
+    "subcategories": {
+      "AI": [
+        "Memory"
+      ],
+      "Memory": [
+        "Other memories"
+      ]
+    },
+    "assetStatus": "ok"
+  },
+  {
     "package": "n8n-nodes-cloudflare-r2-storage",
     "version": "0.3.0",
     "nodePath": "dist/nodes/CloudflareR2/CloudflareR2.node.js",
@@ -48978,30 +49121,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "n8n-nodes-comfyui-ex",
-    "version": "0.0.11",
-    "nodePath": "dist/nodes/ComfyUI/Comfyui.node.js",
-    "displayName": "ComfyUI",
-    "icon": {
-      "light": "assets/icons/community/2cc12d9f5fdaf1c1c5f2af41.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-comfyui-glb",
-    "version": "0.0.3",
-    "nodePath": "dist/nodes/ComfyUI/Comfyui.node.js",
-    "displayName": "ComfyUI",
-    "icon": {
-      "light": "assets/icons/community/2cc12d9f5fdaf1c1c5f2af41.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
     "package": "n8n-nodes-comfyui-image-to-image",
     "version": "3.7.1",
     "nodePath": "dist/nodes/ComfyUI/ComfyuiDualImageToImage.node.js",
@@ -49482,6 +49601,18 @@
     "assetStatus": "ok"
   },
   {
+    "package": "n8n-nodes-conditional-message",
+    "version": "2.1.1",
+    "nodePath": "dist/ConditionalMessage/ConditionalMessage.node.js",
+    "displayName": "Conditional Message",
+    "icon": {
+      "light": "assets/icons/community/78db3bd08a51b54bffe90657.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
     "package": "n8n-nodes-condoc",
     "version": "0.4.3",
     "nodePath": "dist/nodes/ConDoc/ConDoc.node.js",
@@ -49600,6 +49731,21 @@
       "light": "assets/icons/community/bfdd16ac50cb52a0a1ce6eec.png"
     },
     "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-connections",
+    "version": "0.1.0",
+    "nodePath": "dist/nodes/Connections/Connections.node.js",
+    "displayName": "Connections",
+    "icon": {
+      "light": "assets/icons/community/ea9fd2f05278d0a1e162df58.svg",
+      "dark": "assets/icons/community/ecb5002bb6c0b5565a0eb39e.svg"
+    },
+    "categories": [
+      "Communication"
+    ],
     "subcategories": {},
     "assetStatus": "ok"
   },
@@ -50281,6 +50427,21 @@
     "assetStatus": "ok"
   },
   {
+    "package": "n8n-nodes-cotlet",
+    "version": "0.1.0",
+    "nodePath": "dist/nodes/Cotlet/Cotlet.node.js",
+    "displayName": "Cotlet",
+    "icon": {
+      "light": "assets/icons/community/e4cb4b1ee7faa851ddb0dc54.svg",
+      "dark": "assets/icons/community/5ab241f5a30d824688bcb7d6.svg"
+    },
+    "categories": [
+      "Development"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
     "package": "n8n-nodes-couchbase",
     "version": "1.3.3",
     "nodePath": "dist/nodes/Couchbase/Couchbase.node.js",
@@ -50842,32 +51003,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "n8n-nodes-crisphive",
-    "version": "0.1.3",
-    "nodePath": "dist/nodes/Crisphive/Crisphive.node.js",
-    "displayName": "Crisphive",
-    "icon": {
-      "light": "assets/icons/community/4e63a308baf2ba6afa2a5c2f.svg",
-      "dark": "assets/icons/community/4e63a308baf2ba6afa2a5c2f.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-crisphive",
-    "version": "0.1.3",
-    "nodePath": "dist/nodes/CrisphiveTrigger/CrisphiveTrigger.node.js",
-    "displayName": "Crisphive Trigger",
-    "icon": {
-      "light": "assets/icons/community/4e63a308baf2ba6afa2a5c2f.svg",
-      "dark": "assets/icons/community/4e63a308baf2ba6afa2a5c2f.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
     "package": "n8n-nodes-crm",
     "version": "1.0.7",
     "nodePath": "dist/nodes/Crm/Crm.node.js",
@@ -51242,6 +51377,30 @@
     "assetStatus": "ok"
   },
   {
+    "package": "n8n-nodes-csku",
+    "version": "0.2.5",
+    "nodePath": "dist/nodes/Csku/Csku.node.js",
+    "displayName": "CSKU",
+    "icon": {
+      "light": "assets/icons/community/9a1577564d8460d3bd64b376.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-csku",
+    "version": "0.2.5",
+    "nodePath": "dist/nodes/Csku/CskuTrigger.node.js",
+    "displayName": "CSKU Trigger",
+    "icon": {
+      "light": "assets/icons/community/9a1577564d8460d3bd64b376.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
     "package": "n8n-nodes-csvbox",
     "version": "0.1.7",
     "nodePath": "dist/nodes/CSVBox/CsvboxTrigger.node.js",
@@ -51278,54 +51437,6 @@
     "displayName": "CoachTrigger Dev Trigger",
     "icon": {
       "light": "assets/icons/community/673756d455dc1ea06a5166f1.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-cuddler",
-    "version": "0.1.0",
-    "nodePath": "dist/nodes/Cuddler/Cuddler.node.js",
-    "displayName": "Cuddler",
-    "icon": {
-      "light": "assets/icons/community/298ef8c3da309d5e003c440f.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-cuddler",
-    "version": "0.1.0",
-    "nodePath": "dist/nodes/CuddlerTaskCallback/CuddlerTaskCallbackWait.node.js",
-    "displayName": "Cuddler Callback Wait",
-    "icon": {
-      "light": "assets/icons/community/298ef8c3da309d5e003c440f.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-cuddler",
-    "version": "0.1.0",
-    "nodePath": "dist/nodes/CuddlerTaskCallback/CuddlerTaskCallbackReceipt.node.js",
-    "displayName": "Cuddler Task Callback Receipt",
-    "icon": {
-      "light": "assets/icons/community/298ef8c3da309d5e003c440f.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-cuddler",
-    "version": "0.1.0",
-    "nodePath": "dist/nodes/CuddlerTaskCallback/CuddlerTaskCallbackTrigger.node.js",
-    "displayName": "Cuddler Task Callback Trigger",
-    "icon": {
-      "light": "assets/icons/community/298ef8c3da309d5e003c440f.svg"
     },
     "categories": [],
     "subcategories": {},
@@ -52573,7 +52684,7 @@
   },
   {
     "package": "n8n-nodes-dataxapi",
-    "version": "0.2.0",
+    "version": "0.2.1",
     "nodePath": "dist/nodes/DataXApi/DataXApi.node.js",
     "displayName": "DataXAPI",
     "icon": {
@@ -53428,21 +53539,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "n8n-nodes-defuddle",
-    "version": "0.1.6",
-    "nodePath": "dist/nodes/Defuddle/Defuddle.node.js",
-    "displayName": "Defuddle",
-    "icon": {
-      "light": "assets/icons/community/4be564589a60ae2fb5d6f86c.svg"
-    },
-    "categories": [
-      "Marketing & Content",
-      "Utility"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
     "package": "n8n-nodes-delaycloud",
     "version": "1.4.0",
     "nodePath": "dist/nodes/DelayCloud/DelayCloud.node.js",
@@ -53527,6 +53623,32 @@
     "categories": [
       "Productivity"
     ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-delivrie",
+    "version": "1.0.1",
+    "nodePath": "dist/nodes/Delivrie/Delivrie.node.js",
+    "displayName": "Delivrie",
+    "icon": {
+      "light": "assets/icons/community/38db730ad475ab784951c9c7.svg",
+      "dark": "assets/icons/community/c3267b0224e59ee00807925c.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-delivrie",
+    "version": "1.0.1",
+    "nodePath": "dist/nodes/Delivrie/DelivrieTrigger.node.js",
+    "displayName": "Delivrie Trigger",
+    "icon": {
+      "light": "assets/icons/community/38db730ad475ab784951c9c7.svg",
+      "dark": "assets/icons/community/c3267b0224e59ee00807925c.svg"
+    },
+    "categories": [],
     "subcategories": {},
     "assetStatus": "ok"
   },
@@ -55087,16 +55209,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "n8n-nodes-discord-verifier",
-    "version": "0.1.14",
-    "nodePath": "dist/nodes/DiscordVerifier/DiscordVerifier.node.js",
-    "displayName": "Discord Verifier",
-    "icon": {},
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "no-assets"
-  },
-  {
     "package": "n8n-nodes-discoveryone",
     "version": "0.1.3",
     "nodePath": "dist/nodes/DiscoveryOne/DiscoveryOne.node.js",
@@ -55159,22 +55271,6 @@
       "light": "assets/icons/community/c9e868bca80d37f95e56b2da.svg"
     },
     "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-diviup-connect",
-    "version": "1.2.2",
-    "nodePath": "dist/nodes/DiviUpConnect/DiviUpConnect.node.js",
-    "displayName": "DiviUp Connect",
-    "icon": {
-      "light": "assets/icons/community/85f2939b22d5a3fc6a08f53f.svg",
-      "dark": "assets/icons/community/85f2939b22d5a3fc6a08f53f.svg"
-    },
-    "categories": [
-      "Productivity",
-      "Miscellaneous"
-    ],
     "subcategories": {},
     "assetStatus": "ok"
   },
@@ -55309,22 +55405,6 @@
     },
     "categories": [
       "Data & Storage",
-      "Productivity"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-docmint",
-    "version": "0.2.3",
-    "nodePath": "dist/nodes/DocMint/DocMint.node.js",
-    "displayName": "DocMint",
-    "icon": {
-      "light": "assets/icons/community/c0e2fbc5eacc22de34240cde.svg",
-      "dark": "assets/icons/community/376a0e5716656e1c3878f9dd.svg"
-    },
-    "categories": [
-      "Utility",
       "Productivity"
     ],
     "subcategories": {},
@@ -55888,18 +55968,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "n8n-nodes-dolphin-mixtral",
-    "version": "0.1.10",
-    "nodePath": "dist/nodes/DolphinMixtral.node.js",
-    "displayName": "Dolphin Mixtral",
-    "icon": {
-      "light": "assets/icons/community/c78cd11d93d0e13b2f965ea5.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
     "package": "n8n-nodes-domailfix",
     "version": "1.0.0",
     "nodePath": "dist/nodes/Domailfix/Domailfix.node.js",
@@ -56018,21 +56086,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "n8n-nodes-dosya",
-    "version": "0.1.1",
-    "nodePath": "dist/nodes/Dosya/Dosya.node.js",
-    "displayName": "dosya.dev",
-    "icon": {
-      "light": "assets/icons/community/0ddf3f4beb06cdd7d5a5b037.svg",
-      "dark": "assets/icons/community/a5b3fec7f788d6eb62001a52.svg"
-    },
-    "categories": [
-      "Data & Storage"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
     "package": "n8n-nodes-doubao",
     "version": "0.2.10",
     "nodePath": "dist/nodes/DoubaoTts/DoubaoTts.node.js",
@@ -56142,6 +56195,22 @@
     "assetStatus": "ok"
   },
   {
+    "package": "n8n-nodes-drupal",
+    "version": "0.1.13",
+    "nodePath": "dist/nodes/Drupal/Drupal.node.js",
+    "displayName": "Drupal",
+    "icon": {
+      "light": "assets/icons/community/f38d6e7962a6ab2c72303374.svg",
+      "dark": "assets/icons/community/f38d6e7962a6ab2c72303374.svg"
+    },
+    "categories": [
+      "Development",
+      "Developer Tools"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
     "package": "n8n-nodes-dsers",
     "version": "0.1.0",
     "nodePath": "dist/nodes/Dsers/Dsers.node.js",
@@ -56152,6 +56221,21 @@
     },
     "categories": [
       "Sales"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-dty-erpnext-cn",
+    "version": "0.1.12",
+    "nodePath": "dist/nodes/ERPNextCN/ERPNextCN.node.js",
+    "displayName": "erpNextcn",
+    "icon": {
+      "light": "assets/icons/community/9ea6ff6d20f06251bcfd9402.svg"
+    },
+    "categories": [
+      "Finance & Accounting",
+      "Data & Storage"
     ],
     "subcategories": {},
     "assetStatus": "ok"
@@ -57657,6 +57741,24 @@
     "assetStatus": "ok"
   },
   {
+    "package": "n8n-nodes-envia",
+    "version": "0.2.0",
+    "nodePath": "dist/nodes/Envia/Envia.node.js",
+    "displayName": "Envia",
+    "icon": {
+      "light": "assets/icons/community/f3b088e023fa8669ec22c21b.svg"
+    },
+    "categories": [
+      "Miscellaneous"
+    ],
+    "subcategories": {
+      "Miscellaneous": [
+        "Shipping"
+      ]
+    },
+    "assetStatus": "ok"
+  },
+  {
     "package": "n8n-nodes-epic",
     "version": "1.0.8",
     "nodePath": "dist/Epic.node.js",
@@ -58704,6 +58806,34 @@
     "assetStatus": "ok"
   },
   {
+    "package": "n8n-nodes-extractivio",
+    "version": "0.1.0",
+    "nodePath": "dist/nodes/Extractivio/Extractivio.node.js",
+    "displayName": "Extractivio",
+    "icon": {
+      "light": "assets/icons/community/911435be5c194dd4a0aa73bb.svg",
+      "dark": "assets/icons/community/96421216abdaaa146d30e7a7.svg"
+    },
+    "categories": [
+      "Finance & Accounting"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-extractivio",
+    "version": "0.1.0",
+    "nodePath": "dist/nodes/Extractivio/ExtractivioTrigger.node.js",
+    "displayName": "Extractivio Trigger",
+    "icon": {
+      "light": "assets/icons/community/911435be5c194dd4a0aa73bb.svg",
+      "dark": "assets/icons/community/96421216abdaaa146d30e7a7.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
     "package": "n8n-nodes-extralt",
     "version": "0.1.1",
     "nodePath": "dist/nodes/ExtraltTrigger/ExtraltTrigger.node.js",
@@ -58880,6 +59010,18 @@
     "displayName": "Team KPI Tracker",
     "icon": {
       "light": "assets/icons/community/f5d3463e2e89c6817d3e4f58.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-facil-crm-dados",
+    "version": "0.1.14",
+    "nodePath": "dist/nodes/FacilCrm/FacilCrm.node.js",
+    "displayName": "Fácil CRM",
+    "icon": {
+      "light": "assets/icons/community/7f285e2b2eef3d82d657f7fe.svg"
     },
     "categories": [],
     "subcategories": {},
@@ -59280,30 +59422,6 @@
     "displayName": "Fastmail Trigger",
     "icon": {
       "light": "assets/icons/community/88ac5c07ea91a19da307dada.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-fathom",
-    "version": "1.4.0",
-    "nodePath": "dist/nodes/Fathom/Fathom.node.js",
-    "displayName": "Fathom",
-    "icon": {
-      "light": "assets/icons/community/db9a60c920595326de32583e.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-fathom",
-    "version": "1.4.0",
-    "nodePath": "dist/nodes/Fathom/FathomTrigger.node.js",
-    "displayName": "Fathom Trigger",
-    "icon": {
-      "light": "assets/icons/community/db9a60c920595326de32583e.svg"
     },
     "categories": [],
     "subcategories": {},
@@ -60019,6 +60137,21 @@
     "categories": [
       "Sales",
       "Marketing & Content"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-fidem",
+    "version": "0.1.1",
+    "nodePath": "dist/nodes/Fidem/Fidem.node.js",
+    "displayName": "Fidem",
+    "icon": {
+      "light": "assets/icons/community/c7fa2408de78d5fc539b0211.svg",
+      "dark": "assets/icons/community/57654b683330b8e1569de634.svg"
+    },
+    "categories": [
+      "Utility"
     ],
     "subcategories": {},
     "assetStatus": "ok"
@@ -61139,6 +61272,70 @@
     "assetStatus": "ok"
   },
   {
+    "package": "n8n-nodes-flowoffice",
+    "version": "0.3.5",
+    "nodePath": "dist/nodes/FlowOfficeCreateProject/FlowOfficeCreateProject.node.js",
+    "displayName": "Create Project (FlowOffice)",
+    "icon": {
+      "light": "assets/icons/community/36bdfc1158f91521995cc77a.svg",
+      "dark": "assets/icons/community/b5ab2873dc77f493efaac62f.svg"
+    },
+    "categories": [
+      "Development",
+      "Developer Tools"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-flowoffice",
+    "version": "0.3.5",
+    "nodePath": "dist/nodes/FlowOfficeGetProjects/FlowOfficeGetProjects.node.js",
+    "displayName": "Get Projects (FlowOffice)",
+    "icon": {
+      "light": "assets/icons/community/36bdfc1158f91521995cc77a.svg",
+      "dark": "assets/icons/community/b5ab2873dc77f493efaac62f.svg"
+    },
+    "categories": [
+      "Development",
+      "Developer Tools"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-flowoffice",
+    "version": "0.3.5",
+    "nodePath": "dist/nodes/FlowOfficeListBoardColumns/FlowOfficeListBoardColumns.node.js",
+    "displayName": "List columns of a board (FlowOffice)",
+    "icon": {
+      "light": "assets/icons/community/36bdfc1158f91521995cc77a.svg",
+      "dark": "assets/icons/community/b5ab2873dc77f493efaac62f.svg"
+    },
+    "categories": [
+      "Development",
+      "Developer Tools"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-flowoffice",
+    "version": "0.3.5",
+    "nodePath": "dist/nodes/FlowOfficeTriggerOnProjectStatusChange/FlowOfficeTriggerOnProjectStatusChange.node.js",
+    "displayName": "Trigger on Project Status Change (FlowOffice)",
+    "icon": {
+      "light": "assets/icons/community/36bdfc1158f91521995cc77a.svg",
+      "dark": "assets/icons/community/b5ab2873dc77f493efaac62f.svg"
+    },
+    "categories": [
+      "Development",
+      "Developer Tools"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
     "package": "n8n-nodes-flowsery",
     "version": "0.3.0",
     "nodePath": "dist/nodes/Flowsery/Flowsery.node.js",
@@ -61187,6 +61384,68 @@
     "assetStatus": "ok"
   },
   {
+    "package": "n8n-nodes-fluentboards",
+    "version": "0.3.0",
+    "nodePath": "dist/nodes/Fluentboards/Fluentboards.node.js",
+    "displayName": "FluentBoards",
+    "icon": {
+      "light": "assets/icons/community/6ac0bfa9fb3e3ee60da9de3f.svg",
+      "dark": "assets/icons/community/6ac0bfa9fb3e3ee60da9de3f.svg"
+    },
+    "categories": [
+      "Productivity"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-fluentboards",
+    "version": "0.3.0",
+    "nodePath": "dist/nodes/FluentboardsTrigger/FluentboardsTrigger.node.js",
+    "displayName": "FluentBoards Trigger",
+    "icon": {
+      "light": "assets/icons/community/6ac0bfa9fb3e3ee60da9de3f.svg",
+      "dark": "assets/icons/community/6ac0bfa9fb3e3ee60da9de3f.svg"
+    },
+    "categories": [
+      "Productivity"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-fluentbooking",
+    "version": "0.2.0",
+    "nodePath": "dist/nodes/Fluentbooking/Fluentbooking.node.js",
+    "displayName": "FluentBooking",
+    "icon": {
+      "light": "assets/icons/community/39f36d589ea543fc81489ec8.svg",
+      "dark": "assets/icons/community/39f36d589ea543fc81489ec8.svg"
+    },
+    "categories": [
+      "Productivity",
+      "Sales"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-fluentbooking",
+    "version": "0.2.0",
+    "nodePath": "dist/nodes/FluentbookingTrigger/FluentbookingTrigger.node.js",
+    "displayName": "FluentBooking Trigger",
+    "icon": {
+      "light": "assets/icons/community/39f36d589ea543fc81489ec8.svg",
+      "dark": "assets/icons/community/39f36d589ea543fc81489ec8.svg"
+    },
+    "categories": [
+      "Productivity",
+      "Sales"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
     "package": "n8n-nodes-fluentc",
     "version": "2.0.2",
     "nodePath": "dist/nodes/FluentC/FluentC.node.js",
@@ -61196,6 +61455,70 @@
     },
     "categories": [
       "Miscellaneous"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-fluentcart",
+    "version": "0.3.1",
+    "nodePath": "dist/nodes/Fluentcart/Fluentcart.node.js",
+    "displayName": "FluentCart",
+    "icon": {
+      "light": "assets/icons/community/f1618ce08420b21a90db8a39.svg",
+      "dark": "assets/icons/community/fb0682d3ad142a5b88b30266.svg"
+    },
+    "categories": [
+      "Sales",
+      "Finance & Accounting"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-fluentcart",
+    "version": "0.3.1",
+    "nodePath": "dist/nodes/FluentcartTrigger/FluentcartTrigger.node.js",
+    "displayName": "FluentCart Trigger",
+    "icon": {
+      "light": "assets/icons/community/f1618ce08420b21a90db8a39.svg",
+      "dark": "assets/icons/community/fb0682d3ad142a5b88b30266.svg"
+    },
+    "categories": [
+      "Sales",
+      "Finance & Accounting"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-fluentcrm",
+    "version": "0.4.0",
+    "nodePath": "dist/nodes/Fluentcrm/Fluentcrm.node.js",
+    "displayName": "FluentCRM",
+    "icon": {
+      "light": "assets/icons/community/ee645742316a75c2e7296beb.svg",
+      "dark": "assets/icons/community/ee645742316a75c2e7296beb.svg"
+    },
+    "categories": [
+      "Marketing & Content",
+      "Sales"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-fluentcrm",
+    "version": "0.4.0",
+    "nodePath": "dist/nodes/FluentcrmTrigger/FluentcrmTrigger.node.js",
+    "displayName": "FluentCRM Trigger",
+    "icon": {
+      "light": "assets/icons/community/ee645742316a75c2e7296beb.svg",
+      "dark": "assets/icons/community/ee645742316a75c2e7296beb.svg"
+    },
+    "categories": [
+      "Marketing & Content",
+      "Sales"
     ],
     "subcategories": {},
     "assetStatus": "ok"
@@ -61346,6 +61669,18 @@
     "categories": [],
     "subcategories": {},
     "assetStatus": "no-assets"
+  },
+  {
+    "package": "n8n-nodes-form-http-trigger",
+    "version": "0.1.14",
+    "nodePath": "dist/nodes/FormTrigger/FormTrigger.node.js",
+    "displayName": "Form Trigger",
+    "icon": {
+      "light": "assets/icons/community/973b7f310ce70e4cebbba809.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
   },
   {
     "package": "n8n-nodes-formaloo",
@@ -61972,18 +62307,6 @@
     "categories": [
       "Utility"
     ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-freedomspeech",
-    "version": "0.1.1",
-    "nodePath": "dist/nodes/FreedomSpeech/FreedomSpeech.node.js",
-    "displayName": "Freedom Speech",
-    "icon": {
-      "light": "assets/icons/community/2dafd07b848ec290d513be59.svg"
-    },
-    "categories": [],
     "subcategories": {},
     "assetStatus": "ok"
   },
@@ -62630,7 +62953,7 @@
   },
   {
     "package": "n8n-nodes-geloky",
-    "version": "0.3.0",
+    "version": "0.4.0",
     "nodePath": "dist/nodes/Geloky/Geloky.node.js",
     "displayName": "Geloky",
     "icon": {
@@ -62962,6 +63285,18 @@
     "assetStatus": "ok"
   },
   {
+    "package": "n8n-nodes-generate-report",
+    "version": "0.1.0",
+    "nodePath": "dist/nodes/GenerateReport/GenerateReport.node.js",
+    "displayName": "Generate Report",
+    "icon": {
+      "light": "assets/icons/community/d869fcf33ea89968bd22bf4b.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
     "package": "n8n-nodes-genesys-cloud-mcp-plus",
     "version": "1.0.9",
     "nodePath": "dist/nodes/GenesysCloudMcpPlus/GenesysCloudMcpPlus.node.js",
@@ -62997,48 +63332,6 @@
       "Marketing & Content",
       "Productivity"
     ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-genudo",
-    "version": "0.3.1",
-    "nodePath": "dist/nodes/Genudo/Genudo.node.js",
-    "displayName": "Genudo",
-    "icon": {
-      "light": "assets/icons/community/07ee49c871d3ca9d86885a64.svg",
-      "dark": "assets/icons/community/4eb988225efa4637c62904cf.svg"
-    },
-    "categories": [
-      "Sales",
-      "Marketing"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-genudo",
-    "version": "0.3.1",
-    "nodePath": "dist/nodes/GenudoWebChannel/GenudoWebChannel.node.js",
-    "displayName": "Genudo Web Channel",
-    "icon": {
-      "light": "assets/icons/community/07ee49c871d3ca9d86885a64.svg",
-      "dark": "assets/icons/community/4eb988225efa4637c62904cf.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-genudo",
-    "version": "0.3.1",
-    "nodePath": "dist/nodes/GenudoWebChannel/GenudoWebChannelTrigger.node.js",
-    "displayName": "Genudo Web Channel Trigger",
-    "icon": {
-      "light": "assets/icons/community/07ee49c871d3ca9d86885a64.svg",
-      "dark": "assets/icons/community/4eb988225efa4637c62904cf.svg"
-    },
-    "categories": [],
     "subcategories": {},
     "assetStatus": "ok"
   },
@@ -64321,6 +64614,18 @@
     "assetStatus": "ok"
   },
   {
+    "package": "n8n-nodes-google-map-scraper",
+    "version": "0.1.6",
+    "nodePath": "dist/nodes/GoogleMapsScraper/GoogleMapsScraper.node.js",
+    "displayName": "Google Maps Scraper",
+    "icon": {
+      "light": "assets/icons/community/304fa16339b35546ab6102ca.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
     "package": "n8n-nodes-google-maps-agentic",
     "version": "0.5.12",
     "nodePath": "dist/nodes/GoogleMaps/GoogleMaps.node.js",
@@ -64495,6 +64800,20 @@
       "light": "assets/icons/community/d009cb75f0f39c6aeba183e3.svg"
     },
     "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-googleanalytics",
+    "version": "1.0.0",
+    "nodePath": "dist/nodes/GoogleAnalytics/GoogleAnalytics.node.js",
+    "displayName": "Google Analytics",
+    "icon": {
+      "light": "assets/icons/community/95fe8da0ef6dc46f9bf8fa70.svg"
+    },
+    "categories": [
+      "GoogleAnalytics"
+    ],
     "subcategories": {},
     "assetStatus": "ok"
   },
@@ -65301,30 +65620,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "n8n-nodes-gus-ceidg",
-    "version": "1.0.5",
-    "nodePath": "dist/nodes/Ceidg/Ceidg.node.js",
-    "displayName": "CEIDG",
-    "icon": {
-      "light": "assets/icons/community/648826fb108533fddd94fd6e.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-gus-ceidg",
-    "version": "1.0.5",
-    "nodePath": "dist/nodes/GusBir/GusBir.node.js",
-    "displayName": "GUS BIR (REGON)",
-    "icon": {
-      "light": "assets/icons/community/5c1c54e3bfe855e04e314a72.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
     "package": "n8n-nodes-gw-converter",
     "version": "0.5.3",
     "nodePath": "dist/nodes/OcrPdf/OcrPdf.node.js",
@@ -65605,7 +65900,7 @@
   },
   {
     "package": "n8n-nodes-haryai",
-    "version": "0.5.0",
+    "version": "0.5.1",
     "nodePath": "dist/nodes/HaryAi/HaryAi.node.js",
     "displayName": "HaryAI",
     "icon": {
@@ -65712,102 +66007,6 @@
     "categories": [
       "Productivity"
     ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-hbao-zalo",
-    "version": "1.0.7",
-    "nodePath": "dist/nodes/ZaloFriendTrigger/ZaloFriendTrigger.node.js",
-    "displayName": "Zalo CN Friend Trigger",
-    "icon": {
-      "light": "assets/icons/community/28e233aa5fb75187027436ef.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-hbao-zalo",
-    "version": "1.0.7",
-    "nodePath": "dist/nodes/ZaloGroup/ZaloGroup.node.js",
-    "displayName": "Zalo CN Group",
-    "icon": {
-      "light": "assets/icons/community/28e233aa5fb75187027436ef.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-hbao-zalo",
-    "version": "1.0.7",
-    "nodePath": "dist/nodes/ZaloMessageTrigger/ZaloMessageTrigger.node.js",
-    "displayName": "Zalo CN Message Trigger",
-    "icon": {
-      "light": "assets/icons/community/28e233aa5fb75187027436ef.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-hbao-zalo",
-    "version": "1.0.7",
-    "nodePath": "dist/nodes/ZaloPoll/ZaloPoll.node.js",
-    "displayName": "Zalo CN Poll",
-    "icon": {
-      "light": "assets/icons/community/28e233aa5fb75187027436ef.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-hbao-zalo",
-    "version": "1.0.7",
-    "nodePath": "dist/nodes/ZaloSendMessage/ZaloSendMessage.node.js",
-    "displayName": "Zalo CN Send Message",
-    "icon": {
-      "light": "assets/icons/community/28e233aa5fb75187027436ef.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-hbao-zalo",
-    "version": "1.0.7",
-    "nodePath": "dist/nodes/ZaloTag/ZaloTag.node.js",
-    "displayName": "Zalo CN Tag",
-    "icon": {
-      "light": "assets/icons/community/28e233aa5fb75187027436ef.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-hbao-zalo",
-    "version": "1.0.7",
-    "nodePath": "dist/nodes/ZaloUser/ZaloUser.node.js",
-    "displayName": "Zalo CN User",
-    "icon": {
-      "light": "assets/icons/community/28e233aa5fb75187027436ef.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-hbao-zalo",
-    "version": "1.0.7",
-    "nodePath": "dist/nodes/ZaloLoginByQr/ZaloLoginByQr.node.js",
-    "displayName": "Zalo QR Login",
-    "icon": {
-      "light": "assets/icons/community/28e233aa5fb75187027436ef.svg"
-    },
-    "categories": [],
     "subcategories": {},
     "assetStatus": "ok"
   },
@@ -66508,16 +66707,6 @@
     "categories": [],
     "subcategories": {},
     "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-holded",
-    "version": "1.0.6",
-    "nodePath": "dist/nodes/Holded/Holded.node.js",
-    "displayName": "Holded",
-    "icon": {},
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "no-assets"
   },
   {
     "package": "n8n-nodes-hollycrm",
@@ -68875,14 +69064,14 @@
     "assetStatus": "ok"
   },
   {
-    "package": "n8n-nodes-image-hasher",
-    "version": "0.1.1",
-    "nodePath": "dist/nodes/ImageHasher/ImageHasher.node.js",
-    "displayName": "Image Hasher",
-    "icon": {
-      "light": "assets/icons/community/d8abb4583c2c0d5fd0e4c60a.svg"
-    },
-    "categories": [],
+    "package": "n8n-nodes-image-editor-pro",
+    "version": "1.1.8",
+    "nodePath": "dist/nodes/ImageEditorPro/ImageEditorPro.node.js",
+    "displayName": "ImageEditorPro",
+    "icon": {},
+    "categories": [
+      "Image Processing"
+    ],
     "subcategories": {},
     "assetStatus": "ok"
   },
@@ -69364,14 +69553,32 @@
     "assetStatus": "ok"
   },
   {
-    "package": "n8n-nodes-infisical",
-    "version": "1.0.6",
-    "nodePath": "dist/nodes/InfisicalNode/InfisicalNode.node.js",
-    "displayName": "Infisical",
+    "package": "n8n-nodes-inflow-crm",
+    "version": "1.1.0",
+    "nodePath": "dist/nodes/InflowCrm.node.js",
+    "displayName": "Inflow CRM",
     "icon": {
-      "light": "assets/icons/community/f549babe1a7b8184cab8a59d.svg"
+      "light": "assets/icons/community/6caafc8e67943e298d323cb1.png"
     },
-    "categories": [],
+    "categories": [
+      "CRM",
+      "Sales & Marketing"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-inflow-crm",
+    "version": "1.1.0",
+    "nodePath": "dist/nodes/InflowCrmTriggers.node.js",
+    "displayName": "Inflow CRM Trigger",
+    "icon": {
+      "light": "assets/icons/community/6caafc8e67943e298d323cb1.png"
+    },
+    "categories": [
+      "CRM",
+      "Sales & Marketing"
+    ],
     "subcategories": {},
     "assetStatus": "ok"
   },
@@ -70273,6 +70480,16 @@
     ],
     "subcategories": {},
     "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-invinoveritas",
+    "version": "0.8.0",
+    "nodePath": "dist/nodes/Invinoveritas/Invinoveritas.node.js",
+    "displayName": "invinoveritas",
+    "icon": {},
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "no-assets"
   },
   {
     "package": "n8n-nodes-invisible-api",
@@ -73937,18 +74154,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "n8n-nodes-katto",
-    "version": "0.1.5",
-    "nodePath": "dist/nodes/Katto/Katto.node.js",
-    "displayName": "Katto",
-    "icon": {
-      "light": "assets/icons/community/cebfc5cc44c6aef0dcb6a531.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
     "package": "n8n-nodes-keenable",
     "version": "0.1.6",
     "nodePath": "dist/nodes/Keenable/Keenable.node.js",
@@ -74023,6 +74228,18 @@
         "Files"
       ]
     },
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-keitaro",
+    "version": "1.4.4",
+    "nodePath": "dist/nodes/Keitaro/Keitaro.node.js",
+    "displayName": "Keitaro",
+    "icon": {
+      "light": "assets/icons/community/7029a4aab8c08afb09926dc4.svg"
+    },
+    "categories": [],
+    "subcategories": {},
     "assetStatus": "ok"
   },
   {
@@ -75509,32 +75726,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "n8n-nodes-klussenbeheer",
-    "version": "0.2.0",
-    "nodePath": "dist/nodes/Klussenbeheer/Klussenbeheer.node.js",
-    "displayName": "Klussenbeheer",
-    "icon": {
-      "light": "assets/icons/community/b01edc39457403517f27ba49.svg",
-      "dark": "assets/icons/community/b01edc39457403517f27ba49.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-klussenbeheer",
-    "version": "0.2.0",
-    "nodePath": "dist/nodes/KlussenbeheerTrigger/KlussenbeheerTrigger.node.js",
-    "displayName": "Klussenbeheer Trigger",
-    "icon": {
-      "light": "assets/icons/community/b01edc39457403517f27ba49.svg",
-      "dark": "assets/icons/community/b01edc39457403517f27ba49.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
     "package": "n8n-nodes-knack-api-gbastian",
     "version": "34.2.0",
     "nodePath": "dist/nodes/Knack/Knack.node.js",
@@ -75611,18 +75802,6 @@
     "categories": [
       "Utility"
     ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-kokoro",
-    "version": "1.0.4",
-    "nodePath": "dist/nodes/KokoroTTS/KokoroTTS.node.js",
-    "displayName": "Kokoro TTS",
-    "icon": {
-      "light": "assets/icons/community/98fd3b95a3f6c86ad2b01c27.svg"
-    },
-    "categories": [],
     "subcategories": {},
     "assetStatus": "ok"
   },
@@ -75755,7 +75934,7 @@
   },
   {
     "package": "n8n-nodes-kordoc",
-    "version": "0.1.97",
+    "version": "0.1.98",
     "nodePath": "dist/nodes/KorDoc/KorDoc.node.js",
     "displayName": "KorDoc Parser",
     "icon": {
@@ -76171,6 +76350,103 @@
     "displayName": "Langdock",
     "icon": {
       "light": "assets/icons/community/61a6793c4ef1f066ce8423d3.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-langfuse",
+    "version": "0.0.7",
+    "nodePath": "dist/nodes/langfuse/LangfuseGetPrompt/LangfuseGetPrompt.node.js",
+    "displayName": "Get Prompt",
+    "icon": {
+      "light": "assets/icons/community/84e2b39800b6a099e202cfd5.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-langfuse",
+    "version": "0.0.7",
+    "nodePath": "dist/nodes/langfuse/LangfuseCallbackHandler/LangfuseCallbackHandler.node.js",
+    "displayName": "Langfuse Callback Handler",
+    "icon": {
+      "light": "assets/icons/community/84e2b39800b6a099e202cfd5.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-langfuse",
+    "version": "0.0.7",
+    "nodePath": "dist/nodes/langfuse/LangfuseObservation/LangfuseObservation.node.js",
+    "displayName": "Langfuse Observation",
+    "icon": {
+      "light": "assets/icons/community/84e2b39800b6a099e202cfd5.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-langfuse",
+    "version": "0.0.7",
+    "nodePath": "dist/nodes/langfuse/LangfuseTrace/LangfuseTrace.node.js",
+    "displayName": "Langfuse Trace",
+    "icon": {
+      "light": "assets/icons/community/84e2b39800b6a099e202cfd5.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-langfuse",
+    "version": "0.0.7",
+    "nodePath": "dist/nodes/utils/LogCurrentTime/LogCurrentTime.node.js",
+    "displayName": "Log Current Time",
+    "icon": {
+      "light": "assets/icons/community/65698ae74144d8c6591c09f4.svg",
+      "dark": "assets/icons/community/65698ae74144d8c6591c09f4.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-langfuse",
+    "version": "0.0.7",
+    "nodePath": "dist/nodes/langfuse/ModelWithLangfuse/ModelWithLangfuse.node.js",
+    "displayName": "Model with Langfuse",
+    "icon": {
+      "light": "assets/icons/community/84e2b39800b6a099e202cfd5.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-langfuse",
+    "version": "0.0.7",
+    "nodePath": "dist/nodes/langfuse/LangfuseObservationUpdate/LangfuseObservationUpdate.node.js",
+    "displayName": "Update Langfuse Observation",
+    "icon": {
+      "light": "assets/icons/community/84e2b39800b6a099e202cfd5.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-langfuse",
+    "version": "0.0.7",
+    "nodePath": "dist/nodes/langfuse/LangfuseTraceUpdate/LangfuseTraceUpdate.node.js",
+    "displayName": "Update Langfuse Trace",
+    "icon": {
+      "light": "assets/icons/community/84e2b39800b6a099e202cfd5.svg"
     },
     "categories": [],
     "subcategories": {},
@@ -76978,7 +77254,7 @@
   },
   {
     "package": "n8n-nodes-lenz",
-    "version": "0.11.0",
+    "version": "0.12.0",
     "nodePath": "dist/nodes/Lenz/Lenz.node.js",
     "displayName": "Lenz",
     "icon": {
@@ -77727,6 +78003,18 @@
       "Communication",
       "Sales"
     ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-linqer-crm",
+    "version": "1.0.18",
+    "nodePath": "dist/nodes/LinqerCrm/LinqerCrm.node.js",
+    "displayName": "Linqer CRM",
+    "icon": {
+      "light": "assets/icons/community/b71c492fbdbacbba12eb6515.png"
+    },
+    "categories": [],
     "subcategories": {},
     "assetStatus": "ok"
   },
@@ -78897,7 +79185,7 @@
   },
   {
     "package": "n8n-nodes-lula-state-relay",
-    "version": "0.3.1",
+    "version": "0.3.3",
     "nodePath": "dist/nodes/StateRelay/StateRelay.node.js",
     "displayName": "Lula State Relay",
     "icon": {
@@ -78909,7 +79197,7 @@
   },
   {
     "package": "n8n-nodes-lula-state-relay",
-    "version": "0.3.1",
+    "version": "0.3.3",
     "nodePath": "dist/nodes/StateRelay/StateRelayTrigger.node.js",
     "displayName": "Lula State Relay Trigger",
     "icon": {
@@ -79278,32 +79566,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "n8n-nodes-maileon",
-    "version": "1.0.8",
-    "nodePath": "dist/src/Maileon.node.js",
-    "displayName": "Maileon",
-    "icon": {
-      "light": "assets/icons/community/8493e48068584eb8b105a474.svg",
-      "dark": "assets/icons/community/bd66458b258ce73eaf921dcb.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-maileon",
-    "version": "1.0.8",
-    "nodePath": "dist/src/MaileonTrigger.node.js",
-    "displayName": "Maileon Trigger",
-    "icon": {
-      "light": "assets/icons/community/8493e48068584eb8b105a474.svg",
-      "dark": "assets/icons/community/bd66458b258ce73eaf921dcb.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
     "package": "n8n-nodes-maileroo",
     "version": "2.0.3",
     "nodePath": "dist/nodes/Maileroo/Maileroo.node.js",
@@ -79494,38 +79756,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "n8n-nodes-mailmycard",
-    "version": "1.0.3",
-    "nodePath": "dist/nodes/MailMyCard/MailMyCard.node.js",
-    "displayName": "MailMyCard",
-    "icon": {
-      "light": "assets/icons/community/5a715d16bf69b5ed54fbdc3b.svg",
-      "dark": "assets/icons/community/00cab862b58f35e3e926e450.svg"
-    },
-    "categories": [
-      "Marketing & Content",
-      "Communication"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-mailmycard",
-    "version": "1.0.3",
-    "nodePath": "dist/nodes/MailMyCard/MailMyCardTrigger.node.js",
-    "displayName": "MailMyCard Trigger",
-    "icon": {
-      "light": "assets/icons/community/5a715d16bf69b5ed54fbdc3b.svg",
-      "dark": "assets/icons/community/00cab862b58f35e3e926e450.svg"
-    },
-    "categories": [
-      "Marketing & Content",
-      "Communication"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
     "package": "n8n-nodes-mailprobe",
     "version": "1.0.3",
     "nodePath": "dist/nodes/MailProbe/MailProbe.node.js",
@@ -79589,11 +79819,12 @@
   },
   {
     "package": "n8n-nodes-mailveri",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "nodePath": "dist/nodes/MailVeri/MailVeri.node.js",
     "displayName": "MailVeri",
     "icon": {
-      "light": "assets/icons/community/881fdd550cc0a60a2333c91f.svg"
+      "light": "assets/icons/community/881fdd550cc0a60a2333c91f.svg",
+      "dark": "assets/icons/community/881fdd550cc0a60a2333c91f.svg"
     },
     "categories": [
       "Marketing & Content",
@@ -79610,6 +79841,18 @@
     "displayName": "Maison Cartouche",
     "icon": {
       "light": "assets/icons/community/317b3435fd0697f4d95820ac.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-make-pdf",
+    "version": "1.2.4",
+    "nodePath": "dist/nodes/MakePdf/MakePdf.node.js",
+    "displayName": "Make PDF",
+    "icon": {
+      "light": "assets/icons/community/e8b896436434ccd31f1f1f66.svg"
     },
     "categories": [],
     "subcategories": {},
@@ -79922,6 +80165,21 @@
     "categories": [
       "Marketing & Content",
       "Communication"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-marian-coach",
+    "version": "0.1.0",
+    "nodePath": "dist/nodes/MarianCoach/MarianCoach.node.js",
+    "displayName": "Marian Coach (Engineering Leadership)",
+    "icon": {
+      "light": "assets/icons/community/13bc2a2186be01df14d265fb.svg",
+      "dark": "assets/icons/community/351d66130603073f876b011d.svg"
+    },
+    "categories": [
+      "Miscellaneous"
     ],
     "subcategories": {},
     "assetStatus": "ok"
@@ -80355,6 +80613,18 @@
       "Development",
       "Developer Tools"
     ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-mcp-dragorium",
+    "version": "0.1.29",
+    "nodePath": "dist/nodes/McpClient/McpClientBearer.node.js",
+    "displayName": "MCP Client Bearer",
+    "icon": {
+      "light": "assets/icons/community/107d99ded2a84de4b59fb8d6.svg"
+    },
+    "categories": [],
     "subcategories": {},
     "assetStatus": "ok"
   },
@@ -81226,6 +81496,18 @@
     "assetStatus": "ok"
   },
   {
+    "package": "n8n-nodes-meower",
+    "version": "1.9.0",
+    "nodePath": "dist/nodes/Meower/Meower.node.js",
+    "displayName": "Meower",
+    "icon": {
+      "light": "assets/icons/community/5b6f8f239a589ffd452fc17e.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
     "package": "n8n-nodes-mercadopago-flow",
     "version": "1.4.1",
     "nodePath": "dist/nodes/MercadoPago/MercadoPago.node.js",
@@ -81258,38 +81540,6 @@
     "categories": [],
     "subcategories": {},
     "assetStatus": "no-assets"
-  },
-  {
-    "package": "n8n-nodes-mercateer",
-    "version": "0.1.2",
-    "nodePath": "dist/nodes/Mercateer/Mercateer.node.js",
-    "displayName": "Mercateer",
-    "icon": {
-      "light": "assets/icons/community/ff2db6819c675939032d0474.svg",
-      "dark": "assets/icons/community/78769668f1b094d1fb178991.svg"
-    },
-    "categories": [
-      "Communication",
-      "Sales"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-mercateer",
-    "version": "0.1.2",
-    "nodePath": "dist/nodes/MercateerTrigger/MercateerTrigger.node.js",
-    "displayName": "Mercateer Trigger",
-    "icon": {
-      "light": "assets/icons/community/d3ecc896d28e52508fa6363b.svg",
-      "dark": "assets/icons/community/99cb9256f758d8a48f0cb46e.svg"
-    },
-    "categories": [
-      "Communication",
-      "Sales"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
   },
   {
     "package": "n8n-nodes-mercury",
@@ -81445,37 +81695,6 @@
     "categories": [
       "Data & Storage",
       "Development"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-meshcore",
-    "version": "0.9.0",
-    "nodePath": "dist/nodes/MeshCore/MeshCore.node.js",
-    "displayName": "MeshCore",
-    "icon": {
-      "light": "assets/icons/community/d12c1aa8f5bb4f956d825612.svg",
-      "dark": "assets/icons/community/2499bda12a6547df7a835648.svg"
-    },
-    "categories": [
-      "Communication",
-      "Utility"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-meshcore",
-    "version": "0.9.0",
-    "nodePath": "dist/nodes/MeshCoreTrigger/MeshCoreTrigger.node.js",
-    "displayName": "MeshCore Trigger",
-    "icon": {
-      "light": "assets/icons/community/d12c1aa8f5bb4f956d825612.svg",
-      "dark": "assets/icons/community/2499bda12a6547df7a835648.svg"
-    },
-    "categories": [
-      "Communication"
     ],
     "subcategories": {},
     "assetStatus": "ok"
@@ -82424,6 +82643,18 @@
     "assetStatus": "ok"
   },
   {
+    "package": "n8n-nodes-missive",
+    "version": "0.1.15",
+    "nodePath": "dist/nodes/Missive/Missive.node.js",
+    "displayName": "Missive",
+    "icon": {
+      "light": "assets/icons/community/3037ad2a46d9116645304f35.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
     "package": "n8n-nodes-mistral-ocr",
     "version": "1.0.0",
     "nodePath": "dist/nodes/MistralOcr/MistralOcr.node.js",
@@ -82883,6 +83114,18 @@
     "assetStatus": "ok"
   },
   {
+    "package": "n8n-nodes-moodle-full",
+    "version": "0.2.13",
+    "nodePath": "dist/nodes/Moodle/Moodle.node.js",
+    "displayName": "Moodle Full",
+    "icon": {
+      "light": "assets/icons/community/965c0da2836fe77bf789f7ec.png"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
     "package": "n8n-nodes-moon",
     "version": "0.1.1",
     "nodePath": "dist/nodes/MoonChat/MoonChat.node.js",
@@ -83301,19 +83544,6 @@
     "displayName": "Business Central",
     "icon": {
       "light": "assets/icons/community/e0b6061ea2f501b11de6a870.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-msfrog",
-    "version": "0.1.8",
-    "nodePath": "dist/nodes/Msfrog/Msfrog.node.js",
-    "displayName": "MSFrog",
-    "icon": {
-      "light": "assets/icons/community/ee9963a3aad098b5b917329a.svg",
-      "dark": "assets/icons/community/726bed7046dc219e8dce0eab.svg"
     },
     "categories": [],
     "subcategories": {},
@@ -83885,6 +84115,30 @@
     "assetStatus": "ok"
   },
   {
+    "package": "n8n-nodes-n8n-weixin",
+    "version": "0.2.2",
+    "nodePath": "dist/nodes/RespondToWeixin/RespondToWeixin.node.js",
+    "displayName": "Respond to Weixin",
+    "icon": {
+      "light": "assets/icons/community/dfbbb2cd5bcce459d28c251a.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-n8n-weixin",
+    "version": "0.2.2",
+    "nodePath": "dist/nodes/WeixinTrigger/WeixinTrigger.node.js",
+    "displayName": "Weixin Trigger",
+    "icon": {
+      "light": "assets/icons/community/dfbbb2cd5bcce459d28c251a.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
     "package": "n8n-nodes-n8nmcpclient",
     "version": "0.1.10",
     "nodePath": "dist/nodes/SmartMcp/SmartMcp.node.js",
@@ -83898,7 +84152,7 @@
   },
   {
     "package": "n8n-nodes-nadia",
-    "version": "0.4.0",
+    "version": "0.5.0",
     "nodePath": "dist/nodes/Nadia/Nadia.node.js",
     "displayName": "Nadia",
     "icon": {
@@ -83910,7 +84164,7 @@
   },
   {
     "package": "n8n-nodes-nadia",
-    "version": "0.4.0",
+    "version": "0.5.0",
     "nodePath": "dist/nodes/NadiaTrigger/NadiaTrigger.node.js",
     "displayName": "Nadia Trigger",
     "icon": {
@@ -85804,6 +86058,21 @@
     "assetStatus": "ok"
   },
   {
+    "package": "n8n-nodes-niksms",
+    "version": "0.2.0",
+    "nodePath": "dist/nodes/NikSms/NikSms.node.js",
+    "displayName": "NikSMS",
+    "icon": {
+      "light": "assets/icons/community/ddadefd40f5946b0d87fc2ed.svg",
+      "dark": "assets/icons/community/685bc754cd98f92f4d358c42.svg"
+    },
+    "categories": [
+      "Communication"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
     "package": "n8n-nodes-nilai",
     "version": "0.1.6",
     "nodePath": "dist/nodes/NilAi/NilAi.node.js",
@@ -86008,19 +86277,6 @@
     "categories": [],
     "subcategories": {},
     "assetStatus": "no-assets"
-  },
-  {
-    "package": "n8n-nodes-nnipsxxxxx-testing",
-    "version": "0.256.1222226",
-    "nodePath": "dist/nodes/TrendMicroVisionOne/TrendMicroVisionOne.node.js",
-    "displayName": "TrendMicroVisionOne",
-    "icon": {
-      "light": "assets/icons/community/164306e3510952ea9d90794d.svg",
-      "dark": "assets/icons/community/164306e3510952ea9d90794d.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
   },
   {
     "package": "n8n-nodes-nocodb-custom",
@@ -88428,7 +88684,7 @@
   },
   {
     "package": "n8n-nodes-onlinecompiler",
-    "version": "0.1.2",
+    "version": "0.1.3",
     "nodePath": "dist/nodes/OnlineCompiler/OnlineCompiler.node.js",
     "displayName": "OnlineCompiler.io",
     "icon": {
@@ -88810,34 +89066,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "n8n-nodes-openbsp",
-    "version": "0.2.0",
-    "nodePath": "dist/nodes/OpenBsp/OpenBsp.node.js",
-    "displayName": "OpenBSP",
-    "icon": {
-      "light": "assets/icons/community/8c54e43b89d19614a0eea7fb.svg",
-      "dark": "assets/icons/community/8c54e43b89d19614a0eea7fb.svg"
-    },
-    "categories": [
-      "Communication"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-openbsp",
-    "version": "0.2.0",
-    "nodePath": "dist/nodes/OpenBspTrigger/OpenBspTrigger.node.js",
-    "displayName": "OpenBSP Trigger",
-    "icon": {
-      "light": "assets/icons/community/8c54e43b89d19614a0eea7fb.svg",
-      "dark": "assets/icons/community/8c54e43b89d19614a0eea7fb.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
     "package": "n8n-nodes-opencell",
     "version": "1.0.11",
     "nodePath": "dist/nodes/Opencell/Opencell.node.js",
@@ -88856,66 +89084,6 @@
     "displayName": "Opencell Trigger",
     "icon": {
       "light": "assets/icons/community/bfb95987227e845a913a0c84.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-openclaw-weixin",
-    "version": "0.5.1",
-    "nodePath": "dist/nodes/Weixin/Weixin.node.js",
-    "displayName": "OpenClaw Weixin",
-    "icon": {
-      "light": "assets/icons/community/cda45528a605f36c9a84cdab.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-openclaw-weixin",
-    "version": "0.5.1",
-    "nodePath": "dist/nodes/WeixinLoginTrigger/WeixinLoginTrigger.node.js",
-    "displayName": "OpenClaw Weixin Account Binding Trigger",
-    "icon": {
-      "light": "assets/icons/community/cda45528a605f36c9a84cdab.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-openclaw-weixin",
-    "version": "0.5.1",
-    "nodePath": "dist/nodes/WeixinChatTrigger/WeixinChatTrigger.node.js",
-    "displayName": "OpenClaw Weixin Chat Trigger",
-    "icon": {
-      "light": "assets/icons/community/cda45528a605f36c9a84cdab.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-openclaw-weixin",
-    "version": "0.5.1",
-    "nodePath": "dist/nodes/WeixinTrigger/WeixinTrigger.node.js",
-    "displayName": "OpenClaw Weixin Command Trigger",
-    "icon": {
-      "light": "assets/icons/community/cda45528a605f36c9a84cdab.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-openclaw-weixin",
-    "version": "0.5.1",
-    "nodePath": "dist/nodes/WeixinChat/WeixinChat.node.js",
-    "displayName": "OpenClaw Weixin Reply",
-    "icon": {
-      "light": "assets/icons/community/cda45528a605f36c9a84cdab.svg"
     },
     "categories": [],
     "subcategories": {},
@@ -89089,7 +89257,7 @@
   },
   {
     "package": "n8n-nodes-openpgp",
-    "version": "0.2.73",
+    "version": "0.2.74",
     "nodePath": "dist/nodes/OpenPgp/OpenPgp.node.js",
     "displayName": "OpenPGP",
     "icon": {
@@ -90636,18 +90804,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "n8n-nodes-output",
-    "version": "0.2.0",
-    "nodePath": "dist/nodes/Output/Output.node.js",
-    "displayName": "Output",
-    "icon": {
-      "light": "assets/icons/community/9cbaaa4d74170da4af200200.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
     "package": "n8n-nodes-outscraper",
     "version": "0.2.9",
     "nodePath": "dist/nodes/Outscraper/Outscraper.node.js",
@@ -92094,18 +92250,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "n8n-nodes-parallel-workflows",
-    "version": "0.4.3",
-    "nodePath": "dist/nodes/ParallelWorkflowOrchestrator/ParallelWorkflowOrchestrator.node.js",
-    "displayName": "Parallel Workflow Orchestrator",
-    "icon": {
-      "light": "assets/icons/community/ece0c19d14e898f3538a6286.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
     "package": "n8n-nodes-paraplex",
     "version": "0.1.0",
     "nodePath": "nodes/Paraplex/Paraplex.node.js",
@@ -92397,6 +92541,21 @@
         "Chat Models (Recommended)"
       ]
     },
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-paycaptain",
+    "version": "0.4.3",
+    "nodePath": "dist/nodes/PayCaptain/PayCaptain.node.js",
+    "displayName": "PayCaptain",
+    "icon": {
+      "light": "assets/icons/community/a7ccb5224f9a81034f6760df.svg",
+      "dark": "assets/icons/community/a7ccb5224f9a81034f6760df.svg"
+    },
+    "categories": [
+      "Finance & Accounting"
+    ],
+    "subcategories": {},
     "assetStatus": "ok"
   },
   {
@@ -93080,7 +93239,7 @@
   },
   {
     "package": "n8n-nodes-pdfvector",
-    "version": "2.1.24",
+    "version": "2.1.25",
     "nodePath": "dist/nodes/PdfVector/PdfVector.node.js",
     "displayName": "PDF Vector",
     "icon": {
@@ -94716,6 +94875,21 @@
     "assetStatus": "ok"
   },
   {
+    "package": "n8n-nodes-plantain",
+    "version": "0.1.1",
+    "nodePath": "dist/nodes/Plantain/Plantain.node.js",
+    "displayName": "Plantain",
+    "icon": {
+      "light": "assets/icons/community/c94570f1e408c62961af1cda.svg",
+      "dark": "assets/icons/community/78bf98ba7663b9edaa259891.svg"
+    },
+    "categories": [
+      "Marketing & Content"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
     "package": "n8n-nodes-plantscanner-api",
     "version": "0.1.33",
     "nodePath": "dist/nodes/PlantScanner/PlantScanner.node.js",
@@ -95034,7 +95208,7 @@
   },
   {
     "package": "n8n-nodes-pocketbase",
-    "version": "2.40.16",
+    "version": "2.40.17",
     "nodePath": "dist/nodes/PocketbaseTrigger/PocketbaseTrigger.node.js",
     "displayName": "Pocketbase (Beta) Trigger",
     "icon": {
@@ -95050,7 +95224,7 @@
   },
   {
     "package": "n8n-nodes-pocketbase",
-    "version": "2.40.16",
+    "version": "2.40.17",
     "nodePath": "dist/nodes/PocketbaseAdmin/PocketbaseAdmin.node.js",
     "displayName": "Pocketbase Admin",
     "icon": {
@@ -95066,7 +95240,7 @@
   },
   {
     "package": "n8n-nodes-pocketbase",
-    "version": "2.40.16",
+    "version": "2.40.17",
     "nodePath": "dist/nodes/PocketbaseHttp/PocketbaseHttp.node.js",
     "displayName": "Pocketbase HTTP",
     "icon": {
@@ -95121,66 +95295,6 @@
       "Data & Storage",
       "Utility"
     ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-pollinations",
-    "version": "1.0.6",
-    "nodePath": "dist/nodes/PollinationsAIAudio/PollinationsAIAudio.node.js",
-    "displayName": "Pollinations.AI Audio",
-    "icon": {
-      "light": "assets/icons/community/f33388c5efeeec95bc2d21a7.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-pollinations",
-    "version": "1.0.6",
-    "nodePath": "dist/nodes/PollinationsAIChat/PollinationsAIChat.node.js",
-    "displayName": "Pollinations.AI Chat",
-    "icon": {
-      "light": "assets/icons/community/f33388c5efeeec95bc2d21a7.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-pollinations",
-    "version": "1.0.6",
-    "nodePath": "dist/nodes/PollinationsAIImage/PollinationsAIImage.node.js",
-    "displayName": "Pollinations.AI Image",
-    "icon": {
-      "light": "assets/icons/community/f33388c5efeeec95bc2d21a7.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-pollinations",
-    "version": "1.0.6",
-    "nodePath": "dist/nodes/PollinationsAIText/PollinationsAIText.node.js",
-    "displayName": "Pollinations.AI Text",
-    "icon": {
-      "light": "assets/icons/community/f33388c5efeeec95bc2d21a7.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-pollinations",
-    "version": "1.0.6",
-    "nodePath": "dist/nodes/PollinationsAIVision/PollinationsAIVision.node.js",
-    "displayName": "Pollinations.AI Vision",
-    "icon": {
-      "light": "assets/icons/community/f33388c5efeeec95bc2d21a7.svg"
-    },
-    "categories": [],
     "subcategories": {},
     "assetStatus": "ok"
   },
@@ -95527,7 +95641,7 @@
   },
   {
     "package": "n8n-nodes-post-upload",
-    "version": "1.5.0",
+    "version": "1.6.0",
     "nodePath": "dist/nodes/PostUpload/PostUpload.node.js",
     "displayName": "Post-Upload",
     "icon": {
@@ -95543,7 +95657,7 @@
   },
   {
     "package": "n8n-nodes-post-upload",
-    "version": "1.5.0",
+    "version": "1.6.0",
     "nodePath": "dist/nodes/PostUploadTrigger/PostUploadTrigger.node.js",
     "displayName": "Post-Upload Trigger",
     "icon": {
@@ -96144,6 +96258,20 @@
     "assetStatus": "ok"
   },
   {
+    "package": "n8n-nodes-presenton",
+    "version": "1.2.7",
+    "nodePath": "dist/nodes/Presenton/Presenton.node.js",
+    "displayName": "Presenton",
+    "icon": {
+      "light": "assets/icons/community/7ba6116dd74c8d8351834778.svg"
+    },
+    "categories": [
+      "AI Tools"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
     "package": "n8n-nodes-prestashop",
     "version": "0.1.0",
     "nodePath": "dist/nodes/PrestaShop/PrestaShop.node.js",
@@ -96433,36 +96561,6 @@
       "light": "assets/icons/community/c533fae7d30e94f618bf5603.svg"
     },
     "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-privatus-analytics",
-    "version": "0.1.3",
-    "nodePath": "dist/nodes/PrivatusAnalytics/PrivatusAnalytics.node.js",
-    "displayName": "Privatus Analytics",
-    "icon": {
-      "light": "assets/icons/community/d4f3cf45f329578fb916f7eb.svg",
-      "dark": "assets/icons/community/c0ba177c71b5c4f12eae5f49.svg"
-    },
-    "categories": [
-      "Analytics"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-privatus-analytics",
-    "version": "0.1.3",
-    "nodePath": "dist/nodes/PrivatusAnalyticsTrigger/PrivatusAnalyticsTrigger.node.js",
-    "displayName": "Privatus Analytics Trigger",
-    "icon": {
-      "light": "assets/icons/community/d4f3cf45f329578fb916f7eb.svg",
-      "dark": "assets/icons/community/c0ba177c71b5c4f12eae5f49.svg"
-    },
-    "categories": [
-      "Analytics"
-    ],
     "subcategories": {},
     "assetStatus": "ok"
   },
@@ -97220,18 +97318,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "n8n-nodes-pyrogram-plus",
-    "version": "1.0.4",
-    "nodePath": "dist/nodes/TelegramMTProto/TelegramMTProto.node.js",
-    "displayName": "Telegram MTProto",
-    "icon": {
-      "light": "assets/icons/community/964a64e3487b62d8247c608b.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
     "package": "n8n-nodes-python-function",
     "version": "0.1.5",
     "nodePath": "dist/nodes/PythonFunction/PythonFunction.node.js",
@@ -97265,6 +97351,23 @@
     },
     "categories": [
       "Development"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-qbittorrent",
+    "version": "0.6.0",
+    "nodePath": "dist/nodes/QBittorrent/QBittorrent.node.js",
+    "displayName": "qBittorrent",
+    "icon": {
+      "light": "assets/icons/community/b51498e1b4f23a21df284b12.svg",
+      "dark": "assets/icons/community/b51498e1b4f23a21df284b12.svg"
+    },
+    "categories": [
+      "Miscellaneous",
+      "Torrents",
+      "Download"
     ],
     "subcategories": {},
     "assetStatus": "ok"
@@ -97894,21 +97997,6 @@
     "categories": [
       "Finance",
       "Accounting"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-quizell",
-    "version": "1.0.6",
-    "nodePath": "dist/nodes/QuizellTrigger/QuizellTrigger.node.js",
-    "displayName": "Quizell Trigger",
-    "icon": {
-      "light": "assets/icons/community/964983f3823a23742a5908cd.svg"
-    },
-    "categories": [
-      "Marketing & Content",
-      "Analytics"
     ],
     "subcategories": {},
     "assetStatus": "ok"
@@ -98923,34 +99011,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "n8n-nodes-relayion",
-    "version": "0.1.8",
-    "nodePath": "dist/nodes/Relayion/Relayion.node.js",
-    "displayName": "Relayion",
-    "icon": {
-      "light": "assets/icons/community/cbe479827093240307e21e46.png"
-    },
-    "categories": [
-      "Communication"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-relayion",
-    "version": "0.1.8",
-    "nodePath": "dist/nodes/Relayion/RelayionTrigger.node.js",
-    "displayName": "Relayion Trigger",
-    "icon": {
-      "light": "assets/icons/community/cbe479827093240307e21e46.png"
-    },
-    "categories": [
-      "Communication"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
     "package": "n8n-nodes-relayshield",
     "version": "0.1.17",
     "nodePath": "dist/nodes/RelayShield/RelayShield.node.js",
@@ -99031,6 +99091,18 @@
       "Development",
       "Utility"
     ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-remote-scraper",
+    "version": "2.0.57",
+    "nodePath": "dist/nodes/RemoteScraper/RemoteScraperAction.node.js",
+    "displayName": "Remote Scraper Action",
+    "icon": {
+      "light": "assets/icons/community/b66e80b4ba7bc96123554830.svg"
+    },
+    "categories": [],
     "subcategories": {},
     "assetStatus": "ok"
   },
@@ -99847,16 +99919,6 @@
     ],
     "subcategories": {},
     "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-rettiwt",
-    "version": "0.3.4",
-    "nodePath": "lib/nodes/Rettiwt/Rettiwt.node.js",
-    "displayName": "Rettiwt",
-    "icon": {},
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "no-assets"
   },
   {
     "package": "n8n-nodes-revana",
@@ -101950,40 +102012,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "n8n-nodes-scoro",
-    "version": "1.2.0",
-    "nodePath": "dist/nodes/Scoro/Scoro.node.js",
-    "displayName": "Scoro",
-    "icon": {
-      "light": "assets/icons/community/2a0b2538ea2554561d05ad82.svg",
-      "dark": "assets/icons/community/951dbb4f7b19175b0ad965e2.svg"
-    },
-    "categories": [
-      "Productivity",
-      "Finance & Accounting",
-      "Sales"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-scoro",
-    "version": "1.2.0",
-    "nodePath": "dist/nodes/Scoro/ScoroTrigger.node.js",
-    "displayName": "Scoro Trigger",
-    "icon": {
-      "light": "assets/icons/community/2a0b2538ea2554561d05ad82.svg",
-      "dark": "assets/icons/community/951dbb4f7b19175b0ad965e2.svg"
-    },
-    "categories": [
-      "Productivity",
-      "Finance & Accounting",
-      "Sales"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
     "package": "n8n-nodes-scrape-creators",
     "version": "0.1.12",
     "nodePath": "dist/nodes/ScrapeCreators/ScrapeCreators.node.js",
@@ -103498,18 +103526,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "n8n-nodes-sefaz-brasil",
-    "version": "2.0.0",
-    "nodePath": "dist/nodes/SefazBrasil/SefazBrasil.node.js",
-    "displayName": "SEFAZ Brasil",
-    "icon": {
-      "light": "assets/icons/community/939af28b868dd98ed3c713b5.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
     "package": "n8n-nodes-sefaz-nfe-ofx-contabil",
     "version": "1.1.3",
     "nodePath": "nodes/OneDexBrasil/OneDexBrasil.node.js",
@@ -103942,6 +103958,18 @@
       "Marketing",
       "Productivity"
     ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-sendspark",
+    "version": "0.1.15",
+    "nodePath": "dist/nodes/SendSpark/SendSpark.node.js",
+    "displayName": "SendSpark",
+    "icon": {
+      "light": "assets/icons/community/ba8a83577eab2e796f4af954.svg"
+    },
+    "categories": [],
     "subcategories": {},
     "assetStatus": "ok"
   },
@@ -104422,63 +104450,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "n8n-nodes-sgr-tool-calling",
-    "version": "0.1.11",
-    "nodePath": "dist/nodes/SGR/SgrToolCalling.node.js",
-    "displayName": "SGR Agent",
-    "icon": {
-      "light": "assets/icons/community/b5747d2aca2a8e861d114996.svg"
-    },
-    "categories": [
-      "AI"
-    ],
-    "subcategories": {
-      "AI": [
-        "Agents",
-        "Root Nodes"
-      ]
-    },
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-sgr-tool-calling",
-    "version": "0.1.11",
-    "nodePath": "dist/nodes/SGRCustomFinalAnswer/SgrCustomFinalAnswer.node.js",
-    "displayName": "SGR Custom Final Answer Tool",
-    "icon": {
-      "light": "assets/icons/community/b5747d2aca2a8e861d114996.svg"
-    },
-    "categories": [
-      "AI"
-    ],
-    "subcategories": {
-      "AI": [
-        "Tools",
-        "Agents"
-      ]
-    },
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-sgr-tool-calling",
-    "version": "0.1.11",
-    "nodePath": "dist/nodes/SGRTavilySearchTool/SgrTavilySearchTool.node.js",
-    "displayName": "SGR Tavily Search Tool",
-    "icon": {
-      "light": "assets/icons/community/1ea1b8725ad1b8254c599e62.svg"
-    },
-    "categories": [
-      "AI"
-    ],
-    "subcategories": {
-      "AI": [
-        "Tools",
-        "Agents"
-      ]
-    },
-    "assetStatus": "ok"
-  },
-  {
     "package": "n8n-nodes-shalom",
     "version": "1.1.4",
     "nodePath": "dist/nodes/ShalomApi/ShalomApi.node.js",
@@ -104761,7 +104732,7 @@
   },
   {
     "package": "n8n-nodes-shiftmydata",
-    "version": "0.2.0",
+    "version": "0.2.2",
     "nodePath": "dist/nodes/ShiftMyData/ShiftMyData.node.js",
     "displayName": "ShiftMyData",
     "icon": {
@@ -104773,7 +104744,7 @@
   },
   {
     "package": "n8n-nodes-shiftmydata",
-    "version": "0.2.0",
+    "version": "0.2.2",
     "nodePath": "dist/nodes/ShiftMyData/ShiftMyDataTrigger.node.js",
     "displayName": "ShiftMyData Trigger",
     "icon": {
@@ -105368,22 +105339,6 @@
       "dark": "assets/icons/community/e0a56e5c3055d9774a3b0aa4.svg"
     },
     "categories": [
-      "Utility"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-silentfail",
-    "version": "0.3.0",
-    "nodePath": "dist/nodes/SilentFail/SilentFail.node.js",
-    "displayName": "Silent Fail",
-    "icon": {
-      "light": "assets/icons/community/5490cf7886b58d863efad494.svg",
-      "dark": "assets/icons/community/ebf67e2fd1dc30ca127b68c2.svg"
-    },
-    "categories": [
-      "Development",
       "Utility"
     ],
     "subcategories": {},
@@ -106128,25 +106083,6 @@
         "Tools"
       ]
     },
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-skip-trace",
-    "version": "0.0.5",
-    "nodePath": "dist/nodes/ApifySkipTrace/ApifySkipTrace.node.js",
-    "displayName": "Apify API key connection",
-    "icon": {
-      "light": "assets/icons/community/56b7eb0641e03dd55d82ce39.png"
-    },
-    "categories": [
-      "Development",
-      "Marketing & Content",
-      "Sales",
-      "Analytics",
-      "Utility",
-      "Data & Storage"
-    ],
-    "subcategories": {},
     "assetStatus": "ok"
   },
   {
@@ -107131,6 +107067,22 @@
     },
     "categories": [
       "Development"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-snmp",
+    "version": "1.0.0",
+    "nodePath": "dist/nodes/Snmp/Snmp.node.js",
+    "displayName": "SNMP",
+    "icon": {
+      "light": "assets/icons/community/b2fa565c8bc53e0f8276ed61.svg",
+      "dark": "assets/icons/community/b2fa565c8bc53e0f8276ed61.svg"
+    },
+    "categories": [
+      "Development",
+      "Developer Tools"
     ],
     "subcategories": {},
     "assetStatus": "ok"
@@ -110961,6 +110913,16 @@
     "assetStatus": "ok"
   },
   {
+    "package": "n8n-nodes-taime-pro",
+    "version": "2.0.5",
+    "nodePath": "dist/nodes/TaimePro/TaimePro.node.js",
+    "displayName": "Taime Pro",
+    "icon": {},
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "no-assets"
+  },
+  {
     "package": "n8n-nodes-taliware",
     "version": "0.4.1",
     "nodePath": "dist/nodes/TaliwareAgent/TaliwareAgent.node.js",
@@ -112231,6 +112193,18 @@
     "assetStatus": "ok"
   },
   {
+    "package": "n8n-nodes-telegraph",
+    "version": "1.1.6",
+    "nodePath": "dist/nodes/Telegraph/Telegraph.node.js",
+    "displayName": "Telegraph",
+    "icon": {
+      "light": "assets/icons/community/adc66edada44a21fe4a4601e.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
     "package": "n8n-nodes-telemaragonov",
     "version": "1.0.5",
     "nodePath": "dist/nodes/TelegramGramJs/TelegramGramJs.node.js",
@@ -112445,18 +112419,6 @@
     "categories": [
       "Miscellaneous"
     ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-templatefox",
-    "version": "1.2.1",
-    "nodePath": "dist/nodes/TemplateFox/TemplateFox.node.js",
-    "displayName": "TemplateFox",
-    "icon": {
-      "light": "assets/icons/community/c8b0512aabab5d70c41f59ae.svg"
-    },
-    "categories": [],
     "subcategories": {},
     "assetStatus": "ok"
   },
@@ -112832,32 +112794,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "n8n-nodes-test-vector-store",
-    "version": "0.1.21",
-    "nodePath": "dist/nodes/CouchbaseVectorStore/CouchbaseVectorStore.node.js",
-    "displayName": "Couchbase Vector Store",
-    "icon": {
-      "light": "assets/icons/community/ebf693dff1457f09a0afa7a2.svg"
-    },
-    "categories": [
-      "AI"
-    ],
-    "subcategories": {
-      "AI": [
-        "Vector Stores",
-        "Tools",
-        "Root Nodes"
-      ],
-      "Vector Stores": [
-        "Other Vector Stores"
-      ],
-      "Tools": [
-        "Other Tools"
-      ]
-    },
-    "assetStatus": "ok"
-  },
-  {
     "package": "n8n-nodes-test-wts-v2",
     "version": "0.0.22",
     "nodePath": "dist/nodes/Wts/WtsChat.node.js",
@@ -113121,7 +113057,7 @@
   },
   {
     "package": "n8n-nodes-thrivedesk",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "nodePath": "dist/nodes/ThriveDesk/ThriveDesk.node.js",
     "displayName": "ThriveDesk",
     "icon": {
@@ -113133,7 +113069,7 @@
   },
   {
     "package": "n8n-nodes-thrivedesk",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "nodePath": "dist/nodes/ThriveDeskTrigger/ThriveDeskTrigger.node.js",
     "displayName": "ThriveDesk Trigger",
     "icon": {
@@ -113742,6 +113678,30 @@
     "categories": [
       "Sales"
     ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-toneapi",
+    "version": "0.1.16",
+    "nodePath": "dist/nodes/ToneApi/ToneApi.node.js",
+    "displayName": "Tone API",
+    "icon": {
+      "light": "assets/icons/community/b19a7ec20eb8dd08fe53ca1b.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-toneapi",
+    "version": "0.1.16",
+    "nodePath": "dist/nodes/ToonApi/ToonApi.node.js",
+    "displayName": "TOON Format",
+    "icon": {
+      "light": "assets/icons/community/b19a7ec20eb8dd08fe53ca1b.svg"
+    },
+    "categories": [],
     "subcategories": {},
     "assetStatus": "ok"
   },
@@ -114829,6 +114789,18 @@
       "Development",
       "Data & Storage"
     ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-tripit",
+    "version": "0.6.0",
+    "nodePath": "dist/nodes/TripIt/TripIt.node.js",
+    "displayName": "TripIt",
+    "icon": {
+      "light": "assets/icons/community/3a8c5c5f7dd2603898e5ff4f.svg"
+    },
+    "categories": [],
     "subcategories": {},
     "assetStatus": "ok"
   },
@@ -116242,6 +116214,222 @@
     "assetStatus": "ok"
   },
   {
+    "package": "n8n-nodes-unrealircd",
+    "version": "1.0.10",
+    "nodePath": "dist/nodes/UnrealIRCdBan/UnrealIRCdBan.node.js",
+    "displayName": "UnrealIRCd Ban",
+    "icon": {
+      "light": "assets/icons/community/a995fb6e8617d908c21bee95.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-unrealircd",
+    "version": "1.0.10",
+    "nodePath": "dist/nodes/UnrealIRCdBanTool/UnrealIRCdBanTool.node.js",
+    "displayName": "UnrealIRCd Ban Tool",
+    "icon": {
+      "light": "assets/icons/community/a995fb6e8617d908c21bee95.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-unrealircd",
+    "version": "1.0.10",
+    "nodePath": "dist/nodes/UnrealIRCdChannel/UnrealIRCdChannel.node.js",
+    "displayName": "UnrealIRCd Channel",
+    "icon": {
+      "light": "assets/icons/community/a995fb6e8617d908c21bee95.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-unrealircd",
+    "version": "1.0.10",
+    "nodePath": "dist/nodes/UnrealIRCdChannelTool/UnrealIRCdChannelTool.node.js",
+    "displayName": "UnrealIRCd Channel Tool",
+    "icon": {
+      "light": "assets/icons/community/a995fb6e8617d908c21bee95.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-unrealircd",
+    "version": "1.0.10",
+    "nodePath": "dist/nodes/UnrealIRCdLog/UnrealIRCdLog.node.js",
+    "displayName": "UnrealIRCd Log",
+    "icon": {
+      "light": "assets/icons/community/a995fb6e8617d908c21bee95.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-unrealircd",
+    "version": "1.0.10",
+    "nodePath": "dist/nodes/UnrealIRCdLogTool/UnrealIRCdLogTool.node.js",
+    "displayName": "UnrealIRCd Log Tool",
+    "icon": {
+      "light": "assets/icons/community/a995fb6e8617d908c21bee95.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-unrealircd",
+    "version": "1.0.10",
+    "nodePath": "dist/nodes/UnrealIRCdRpc/UnrealIRCdRpc.node.js",
+    "displayName": "UnrealIRCd RPC",
+    "icon": {
+      "light": "assets/icons/community/a995fb6e8617d908c21bee95.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-unrealircd",
+    "version": "1.0.10",
+    "nodePath": "dist/nodes/UnrealIRCdRpcTool/UnrealIRCdRpcTool.node.js",
+    "displayName": "UnrealIRCd RPC Tool",
+    "icon": {
+      "light": "assets/icons/community/a995fb6e8617d908c21bee95.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-unrealircd",
+    "version": "1.0.10",
+    "nodePath": "dist/nodes/UnrealIRCdServer/UnrealIRCdServer.node.js",
+    "displayName": "UnrealIRCd Server",
+    "icon": {
+      "light": "assets/icons/community/a995fb6e8617d908c21bee95.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-unrealircd",
+    "version": "1.0.10",
+    "nodePath": "dist/nodes/UnrealIRCdServerTool/UnrealIRCdServerTool.node.js",
+    "displayName": "UnrealIRCd Server Tool",
+    "icon": {
+      "light": "assets/icons/community/a995fb6e8617d908c21bee95.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-unrealircd",
+    "version": "1.0.10",
+    "nodePath": "dist/nodes/UnrealIRCdSpamfilter/UnrealIRCdSpamfilter.node.js",
+    "displayName": "UnrealIRCd Spamfilter",
+    "icon": {
+      "light": "assets/icons/community/a995fb6e8617d908c21bee95.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-unrealircd",
+    "version": "1.0.10",
+    "nodePath": "dist/nodes/UnrealIRCdSpamfilterTool/UnrealIRCdSpamfilterTool.node.js",
+    "displayName": "UnrealIRCd Spamfilter Tool",
+    "icon": {
+      "light": "assets/icons/community/a995fb6e8617d908c21bee95.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-unrealircd",
+    "version": "1.0.10",
+    "nodePath": "dist/nodes/UnrealIRCdStats/UnrealIRCdStats.node.js",
+    "displayName": "UnrealIRCd Stats",
+    "icon": {
+      "light": "assets/icons/community/a995fb6e8617d908c21bee95.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-unrealircd",
+    "version": "1.0.10",
+    "nodePath": "dist/nodes/UnrealIRCdStatsTool/UnrealIRCdStatsTool.node.js",
+    "displayName": "UnrealIRCd Stats Tool",
+    "icon": {
+      "light": "assets/icons/community/a995fb6e8617d908c21bee95.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-unrealircd",
+    "version": "1.0.10",
+    "nodePath": "dist/nodes/UnrealIRCdUser/UnrealIRCdUser.node.js",
+    "displayName": "UnrealIRCd User",
+    "icon": {
+      "light": "assets/icons/community/a995fb6e8617d908c21bee95.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-unrealircd",
+    "version": "1.0.10",
+    "nodePath": "dist/nodes/UnrealIRCdUserTool/UnrealIRCdUserTool.node.js",
+    "displayName": "UnrealIRCd User Tool",
+    "icon": {
+      "light": "assets/icons/community/a995fb6e8617d908c21bee95.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-unrealircd",
+    "version": "1.0.10",
+    "nodePath": "dist/nodes/UnrealIRCdWhowas/UnrealIRCdWhowas.node.js",
+    "displayName": "UnrealIRCd Whowas",
+    "icon": {
+      "light": "assets/icons/community/a995fb6e8617d908c21bee95.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
+    "package": "n8n-nodes-unrealircd",
+    "version": "1.0.10",
+    "nodePath": "dist/nodes/UnrealIRCdWhowasTool/UnrealIRCdWhowasTool.node.js",
+    "displayName": "UnrealIRCd Whowas Tool",
+    "icon": {
+      "light": "assets/icons/community/a995fb6e8617d908c21bee95.svg"
+    },
+    "categories": [],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
     "package": "n8n-nodes-unsora",
     "version": "0.1.1",
     "nodePath": "dist/nodes/Unsora/Unsora.node.js",
@@ -116345,18 +116533,6 @@
         "Data Transformation"
       ]
     },
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-up-api",
-    "version": "2.0.5",
-    "nodePath": "dist/nodes/UpApi/UpApi.node.js",
-    "displayName": "Up API",
-    "icon": {
-      "light": "assets/icons/community/f1e7fafbcc6f2564b941b5ee.svg"
-    },
-    "categories": [],
-    "subcategories": {},
     "assetStatus": "ok"
   },
   {
@@ -116809,30 +116985,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "n8n-nodes-vanta",
-    "version": "1.0.0",
-    "nodePath": "dist/nodes/Vanta/Vanta.node.js",
-    "displayName": "Vanta",
-    "icon": {
-      "light": "assets/icons/community/b25e59852b17aeac985d5b15.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-vanta",
-    "version": "1.0.0",
-    "nodePath": "dist/nodes/Vanta/VantaTrigger.node.js",
-    "displayName": "Vanta Trigger",
-    "icon": {
-      "light": "assets/icons/community/b25e59852b17aeac985d5b15.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
     "package": "n8n-nodes-vapi",
     "version": "1.0.1",
     "nodePath": "dist/nodes/Vapi/Vapi.node.js",
@@ -116988,19 +117140,6 @@
     "displayName": "Vast AI",
     "icon": {
       "light": "assets/icons/community/71e7f9f944ca9487a154a5af.svg"
-    },
-    "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-vatfix-plus",
-    "version": "1.0.22",
-    "nodePath": "dist/nodes/Vatfix/Vatfix.node.js",
-    "displayName": "VATFix Plus",
-    "icon": {
-      "light": "assets/icons/community/2f8f3993496bd69f52a502f1.svg",
-      "dark": "assets/icons/community/2f8f3993496bd69f52a502f1.svg"
     },
     "categories": [],
     "subcategories": {},
@@ -117359,14 +117498,18 @@
     "assetStatus": "ok"
   },
   {
-    "package": "n8n-nodes-verdesk",
-    "version": "0.1.10",
-    "nodePath": "dist/nodes/Verdesk/Verdesk.node.js",
-    "displayName": "Verdesk",
+    "package": "n8n-nodes-verdo",
+    "version": "0.1.2",
+    "nodePath": "dist/nodes/Verdo/Verdo.node.js",
+    "displayName": "Verdo",
     "icon": {
-      "light": "assets/icons/community/24ffb3c10d69fb13ceea1c24.svg"
+      "light": "assets/icons/community/d4f0ad2b3c60de7abd10fac9.svg",
+      "dark": "assets/icons/community/e23140c1d00b70242b5c1ecd.svg"
     },
-    "categories": [],
+    "categories": [
+      "Productivity",
+      "Communication"
+    ],
     "subcategories": {},
     "assetStatus": "ok"
   },
@@ -117428,18 +117571,6 @@
       "Marketing",
       "Utility"
     ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-verify-webhook",
-    "version": "0.1.0",
-    "nodePath": "dist/nodes/VerifyWebhook/VerifyWebhook.node.js",
-    "displayName": "Verify Webhook",
-    "icon": {
-      "light": "assets/icons/community/5a2967f233cf37668a63281b.svg"
-    },
-    "categories": [],
     "subcategories": {},
     "assetStatus": "ok"
   },
@@ -117691,22 +117822,6 @@
     },
     "categories": [
       "Video Processing"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-video-downloader",
-    "version": "1.3.0",
-    "nodePath": "dist/nodes/VideoDownloader/VideoDownloader.node.js",
-    "displayName": "Video Downloader",
-    "icon": {
-      "light": "assets/icons/community/dedac4c97d8b6390a66f65f3.svg",
-      "dark": "assets/icons/community/dedac4c97d8b6390a66f65f3.svg"
-    },
-    "categories": [
-      "Development",
-      "Developer Tools"
     ],
     "subcategories": {},
     "assetStatus": "ok"
@@ -118101,21 +118216,6 @@
     "assetStatus": "ok"
   },
   {
-    "package": "n8n-nodes-vntana",
-    "version": "0.5.1",
-    "nodePath": "dist/nodes/Vntana/Vntana.node.js",
-    "displayName": "VNTANA",
-    "icon": {
-      "light": "assets/icons/community/6603fb89712f95ac583afff6.svg"
-    },
-    "categories": [
-      "Marketing & Content",
-      "Miscellaneous"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
     "package": "n8n-nodes-voalle",
     "version": "2.0.5",
     "nodePath": "dist/nodes/Voalle/Voalle.node.js",
@@ -118503,24 +118603,6 @@
     "subcategories": {
       "AI": [
         "Rerankers"
-      ]
-    },
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-voyageai-embeddings-unofficial",
-    "version": "0.1.6",
-    "nodePath": "dist/nodes/EmbeddingsVoyageAi/EmbeddingsVoyageAi.node.js",
-    "displayName": "Embeddings Voyage AI",
-    "icon": {
-      "light": "assets/icons/community/3d81671ea6611a734c8254a6.svg"
-    },
-    "categories": [
-      "AI"
-    ],
-    "subcategories": {
-      "AI": [
-        "Embeddings"
       ]
     },
     "assetStatus": "ok"
@@ -119347,36 +119429,6 @@
       "light": "assets/icons/community/25a6d791df316b6c6aaf8a19.png"
     },
     "categories": [],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-wasync",
-    "version": "0.1.5",
-    "nodePath": "dist/nodes/WASync/Wasync.node.js",
-    "displayName": "WASync",
-    "icon": {
-      "light": "assets/icons/community/2013925b92316c76510db324.svg",
-      "dark": "assets/icons/community/1d4ef9297ddb86f9324e1040.svg"
-    },
-    "categories": [
-      "Communication"
-    ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-wasync",
-    "version": "0.1.5",
-    "nodePath": "dist/nodes/WASyncTrigger/WasyncTrigger.node.js",
-    "displayName": "WASync Trigger",
-    "icon": {
-      "light": "assets/icons/community/2013925b92316c76510db324.svg",
-      "dark": "assets/icons/community/1d4ef9297ddb86f9324e1040.svg"
-    },
-    "categories": [
-      "Communication"
-    ],
     "subcategories": {},
     "assetStatus": "ok"
   },
@@ -121198,7 +121250,7 @@
   },
   {
     "package": "n8n-nodes-whatsapp-retentionstack",
-    "version": "0.3.0",
+    "version": "0.3.3",
     "nodePath": "dist/nodes/WhatsAppRetentionStack/WhatsAppRetentionStack.node.js",
     "displayName": "WhatsApp by Retention Stack",
     "icon": {
@@ -121211,7 +121263,7 @@
   },
   {
     "package": "n8n-nodes-whatsapp-retentionstack",
-    "version": "0.3.0",
+    "version": "0.3.3",
     "nodePath": "dist/nodes/WhatsAppRetentionStack/WhatsAppRetentionStackTrigger.node.js",
     "displayName": "WhatsApp by Retention Stack Trigger",
     "icon": {
@@ -121895,6 +121947,21 @@
     "assetStatus": "ok"
   },
   {
+    "package": "n8n-nodes-working-days",
+    "version": "0.1.1",
+    "nodePath": "dist/nodes/WorkingDays/WorkingDays.node.js",
+    "displayName": "Working Days",
+    "icon": {
+      "light": "assets/icons/community/ecfd210b87db0a2022f38ce1.svg",
+      "dark": "assets/icons/community/ecfd210b87db0a2022f38ce1.svg"
+    },
+    "categories": [
+      "Productivity"
+    ],
+    "subcategories": {},
+    "assetStatus": "ok"
+  },
+  {
     "package": "n8n-nodes-worldrouter",
     "version": "0.1.0",
     "nodePath": "dist/nodes/WorldRouterChatModel/WorldRouterChatModel.node.js",
@@ -122459,18 +122526,6 @@
       "Marketing & Content",
       "Sales"
     ],
-    "subcategories": {},
-    "assetStatus": "ok"
-  },
-  {
-    "package": "n8n-nodes-xagent",
-    "version": "0.1.7",
-    "nodePath": "dist/nodes/XAgent/XAgent.node.js",
-    "displayName": "XAgent",
-    "icon": {
-      "light": "assets/icons/community/a385328e7caa69af201e7b09.png"
-    },
-    "categories": [],
     "subcategories": {},
     "assetStatus": "ok"
   },
