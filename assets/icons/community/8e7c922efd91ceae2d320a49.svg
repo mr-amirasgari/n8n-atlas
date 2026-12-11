@@ -1,0 +1,11 @@
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 256 256">
+  <ns0:defs>
+    <ns0:linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><ns0:stop offset="0" stop-color="#1e1e1e" /><ns0:stop offset="1" stop-color="#151515" /></ns0:linearGradient>
+    <ns0:clipPath id="clip"><ns0:rect width="256" height="256" rx="60" /></ns0:clipPath>
+    <ns0:filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><ns0:feGaussianBlur stdDeviation="6" result="b" /><ns0:feMerge><ns0:feMergeNode in="b" /><ns0:feMergeNode in="SourceGraphic" /></ns0:feMerge></ns0:filter>
+  </ns0:defs>
+  <ns0:rect width="256" height="256" rx="60" fill="url(#bg)" />
+  <ns0:g clip-path="url(#clip)"><ns0:path d="M96 128L187.1 52.9L199.7 71.7Z" fill="#FFB03B" opacity=".92" /><ns0:path d="M96 128L205.0 82.8L211.6 104.5Z" fill="#FF3B5C" opacity=".92" /><ns0:path d="M96 128L213.5 116.7L213.5 139.3Z" fill="#FF2D95" opacity=".92" /><ns0:path d="M96 128L211.6 151.5L205.0 173.2Z" fill="#7C3AED" opacity=".92" /><ns0:path d="M96 128L199.7 184.3L187.1 203.1Z" fill="#3B82F6" opacity=".92" /></ns0:g>
+  <ns0:path d="M22 128H92" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".95" />
+  <ns0:circle cx="96" cy="128" r="15" fill="#fff" filter="url(#glow)" />
+</ns0:svg>
