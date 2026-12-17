@@ -1,0 +1,16 @@
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 48 48">
+  <ns0:defs>
+    <ns0:linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <ns0:stop offset="0%" stop-color="#7C3AED" />
+      <ns0:stop offset="55%" stop-color="#6D28D9" />
+      <ns0:stop offset="100%" stop-color="#0D9488" />
+    </ns0:linearGradient>
+    <ns0:linearGradient id="pulse" x1="0%" y1="50%" x2="100%" y2="50%">
+      <ns0:stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9" />
+      <ns0:stop offset="100%" stop-color="#5EEAD4" />
+    </ns0:linearGradient>
+  </ns0:defs>
+  <ns0:rect x="0" y="0" width="48" height="48" rx="11" ry="11" fill="url(#bg)" />
+  <ns0:path d="M6 26 H14 L18 26 L22 12 L28 40 L34 20 L38 26 H42" fill="none" stroke="url(#pulse)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+  <ns0:circle cx="22" cy="12" r="2.6" fill="#5EEAD4" />
+</ns0:svg>

@@ -1,0 +1,13 @@
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <ns0:defs>
+    <ns0:filter id="rough" x="-10%" y="-10%" width="120%" height="120%">
+      <ns0:feTurbulence type="fractalNoise" baseFrequency="0.55" numOctaves="2" seed="7" result="noise" />
+      <ns0:feDisplacementMap in="SourceGraphic" in2="noise" scale="3.5" />
+    </ns0:filter>
+  </ns0:defs>
+  <ns0:g filter="url(#rough)" fill="#4f46e5">
+    <ns0:rect x="22" y="12" width="56" height="14" rx="3" />
+    <ns0:rect x="40" y="22" width="20" height="56" rx="2" />
+    <ns0:rect x="22" y="74" width="56" height="14" rx="3" />
+  </ns0:g>
+</ns0:svg>
