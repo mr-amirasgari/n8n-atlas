@@ -1,0 +1,64 @@
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" viewBox="0 0 256 320" fill="none">
+  <ns0:defs>
+    <ns0:linearGradient id="pageGrad" x1="24" y1="12" x2="220" y2="288" gradientUnits="userSpaceOnUse">
+      <ns0:stop offset="0%" stop-color="#FFFFFF" />
+      <ns0:stop offset="100%" stop-color="#DCE4EE" />
+    </ns0:linearGradient>
+    <ns0:linearGradient id="foldGrad" x1="176" y1="12" x2="232" y2="68" gradientUnits="userSpaceOnUse">
+      <ns0:stop offset="0%" stop-color="#E2E8F0" />
+      <ns0:stop offset="100%" stop-color="#FFFFFF" />
+    </ns0:linearGradient>
+    <ns0:linearGradient id="goldBorder" x1="56" y1="276" x2="184" y2="314" gradientUnits="userSpaceOnUse">
+      <ns0:stop offset="0%" stop-color="#E5C158" />
+      <ns0:stop offset="50%" stop-color="#C59B27" />
+      <ns0:stop offset="100%" stop-color="#9A7418" />
+    </ns0:linearGradient>
+    <ns0:clipPath id="ribbonClip">
+      <ns0:path d="M24 12H176L232 68V268C232 279.046 223.046 288 212 288H44C32.954 288 24 279.046 24 268V32C24 20.954 32.954 12 44 12Z" />
+    </ns0:clipPath>
+  </ns0:defs>
+
+  
+  <ns0:path d="M44 12H176L232 68V268C232 279.046 223.046 288 212 288H44C32.954 288 24 279.046 24 268V32C24 20.954 32.954 12 44 12Z" fill="url(#pageGrad)" stroke="#CBD5E1" stroke-width="3" />
+
+  
+  <ns0:path d="M176 12V52C176 60.837 183.163 68 192 68H232L176 12Z" fill="url(#foldGrad)" stroke="#CBD5E1" stroke-width="2" stroke-linejoin="round" />
+
+  
+  <ns0:rect x="44" y="42" width="78" height="10" rx="5" fill="#13294B" />
+  <ns0:rect x="44" y="64" width="102" height="10" rx="5" fill="#13294B" />
+  <ns0:rect x="44" y="86" width="86" height="10" rx="5" fill="#13294B" />
+  <ns0:rect x="44" y="108" width="58" height="10" rx="5" fill="#13294B" />
+
+  
+  <ns0:path d="M174 88L160 100L174 112" stroke="#13294B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <ns0:path d="M198 88L212 100L198 112" stroke="#13294B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <ns0:path d="M190 83L182 117" stroke="#13294B" stroke-width="5.5" stroke-linecap="round" />
+
+  
+  <ns0:circle cx="49" cy="145" r="5.5" fill="#13294B" />
+  <ns0:rect x="66" y="140" width="144" height="10" rx="5" fill="#13294B" />
+  <ns0:rect x="78" y="160" width="128" height="10" rx="5" fill="#13294B" />
+  <ns0:rect x="78" y="180" width="38" height="10" rx="5" fill="#13294B" />
+  <ns0:rect x="124" y="180" width="80" height="10" rx="5" fill="#13294B" />
+
+  <ns0:circle cx="49" cy="205" r="5.5" fill="#13294B" />
+  <ns0:rect x="66" y="200" width="144" height="10" rx="5" fill="#13294B" />
+
+  <ns0:circle cx="49" cy="225" r="5.5" fill="#13294B" />
+  <ns0:rect x="66" y="220" width="110" height="10" rx="5" fill="#13294B" />
+
+  
+  <ns0:text x="44" y="264" fill="#13294B" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="25" letter-spacing="0.5">ZUGFeRD</ns0:text>
+
+  
+  <ns0:g clip-path="url(#ribbonClip)">
+    <ns0:polygon points="150,300 245,165 260,177 165,312" fill="#0A0A0A" />
+    <ns0:polygon points="165,312 260,177 275,189 180,324" fill="#DD0000" />
+    <ns0:polygon points="180,324 275,189 290,201 195,336" fill="#FFCE00" />
+  </ns0:g>
+
+  
+  <ns0:rect x="56" y="276" width="128" height="36" rx="8" fill="#0B1F3F" stroke="url(#goldBorder)" stroke-width="3.5" />
+  <ns0:text x="120" y="300" text-anchor="middle" fill="#D4AF37" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="20" letter-spacing="1">XML | PDF</ns0:text>
+</ns0:svg>
