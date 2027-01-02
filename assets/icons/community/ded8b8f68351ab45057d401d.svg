@@ -1,0 +1,24 @@
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 50 50" fill="none">
+    <ns0:defs>
+        <ns0:linearGradient id="bg" x1="7" y1="5" x2="45" y2="47" gradientUnits="userSpaceOnUse">
+            <ns0:stop stop-color="#1E8E84" />
+            <ns0:stop offset="1" stop-color="#1F8278" />
+        </ns0:linearGradient>
+        <ns0:clipPath id="clipRound">
+            <ns0:rect x="0" y="0" width="50" height="50" rx="12" ry="12" />
+        </ns0:clipPath>
+    </ns0:defs>
+    <ns0:g clip-path="url(#clipRound)">
+        <ns0:rect x="0" y="0" width="50" height="50" fill="url(#bg)" />
+        <ns0:path d="M-5 10C6 0 20 -2 32 1C41 3 47 9 55 18V-5H-5V10Z" fill="white" opacity="0.10" />
+        <ns0:path d="M-5 55V38C3 46 13 52 25 53C37 54 46 51 55 44V55H-5Z" fill="black" opacity="0.06" />
+        <ns0:path fill-rule="evenodd" clip-rule="evenodd" d="M7.779 43.5892C10.1019 43.846 13.0061 43.1836 15.0682 42.1825C24.0225 47.1318 38.0197 46.8954 46.4923 41.4732C46.8209 40.9803 47.1279 40.4677 47.4128 39.9363C49.1062 36.7779 50.0004 33.22 50.0004 27.1316V22.7175C50.0004 16.629 49.1062 13.0711 47.4128 9.91273C45.7385 6.75436 43.2461 4.28093 40.0877 2.58758C36.9293 0.894239 33.3714 0 27.283 0H22.8499C17.6644 0 14.2982 0.652754 11.4699 1.89893C11.3153 2.03737 11.1636 2.17818 11.0151 2.32135C2.71734 10.3203 2.08658 27.6593 9.12279 37.0782C9.13064 37.0921 9.13933 37.1061 9.14889 37.1203C10.2334 38.7185 9.18694 41.5154 7.55068 43.1516C7.28431 43.399 7.37944 43.5512 7.779 43.5892Z" fill="white" />
+    </ns0:g>
+    <ns0:g transform="translate(20 14)">
+        <ns0:circle cx="9" cy="9" r="16" fill="#EAFFFD" opacity="0.95" />
+        <ns0:circle cx="9" cy="9" r="14" fill="none" stroke="#ABD8C8" stroke-width="1" />
+        <ns0:line x1="9" y1="9" x2="9" y2="-1" stroke="#079C90" stroke-width="2" stroke-linecap="round" />
+        <ns0:line x1="9" y1="9" x2="14" y2="9" stroke="#079C90" stroke-width="2" stroke-linecap="round" />
+        <ns0:circle cx="9" cy="9" r="0.8" fill="#079C90" />
+    </ns0:g>
+</ns0:svg>
